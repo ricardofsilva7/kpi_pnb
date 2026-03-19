@@ -1,0 +1,22 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2088318,2213189,MARCAÇÃO DE PONTO,935540,935540,Média,Em análise,2025-10-06T14:20:55.000-0300,2025-10-06T18:36:44.000-0300,Alexandre Dias Faria
+Problema,JDD-2088106,2212973,problema de validação pagamento de boleto,,742972,Paralização,Aberto,2025-10-06T11:38:56.000-0300,2025-10-06T11:39:02.000-0300,Cezar Azevedo Florio
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-10-06T10:45:51.000-0300,Alexandre Dias Faria
+Problema,JDD-2076561,2200432,PROBLEMA:  SYNCHRO - Documentos com cálculos incorretos,,715521,Muito Baixa,Aberto,2025-09-24T11:05:12.000-0300,2025-10-06T16:32:03.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-06T10:10:07.000-0300,Alexandre Dias Faria
+Problema,JDD-2061115,2183542,[PROBLEMA] FALHA DESCONTO DA PRIMEIRA COMPRA ,,935538,Média,Aberto,2025-09-09T09:31:19.000-0300,2025-10-06T09:11:43.000-0300,Victor Soares Assuncao
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-10-06T15:44:50.000-0300,Alexandre Dias Faria
+Problema,JDD-2048459,2169553,DOCK PR - Transações duplicadas e tardia - ELO - PR JDD-1107386,757991,751455,Baixa,Em análise,2025-08-27T17:41:39.000-0300,2025-10-06T12:02:49.000-0300,Cezar Azevedo Florio
+Problema,JDD-2001894,2119664,DOCK PR- CONTA/CARTAO] Duplicidade de parcelamento,757991,751455,Paralização,Em análise,2025-07-18T09:28:51.000-0300,2025-10-06T13:26:54.000-0300,Cezar Azevedo Florio
+Problema,JDD-1952659,2068767,Análise de Recorrência | Alertas GCP,743812,759205,Baixa,Em análise,2025-06-05T13:55:46.000-0300,2025-10-06T10:33:38.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1939609,2055277,[PROBLEMA] Problema do Balance  - TTR referente ao HUB 01 ,935538,743812,Baixa,Em análise,2025-05-23T20:53:33.000-0300,2025-10-06T10:37:55.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1858648,1971765,DOCK - PR - TOMBAMENTO DO SISTEMA IRIS PARA O DOCK CONSOLE ,757991,751455,Baixa,Em análise,2025-03-14T16:42:28.000-0300,2025-10-06T11:35:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-1856997,1970022,PROBLEMA: EBS - AI Aprovação Tela DDV,700423,754234,Baixa,Aberto,2025-03-13T11:45:26.000-0300,2025-10-06T22:33:58.000-0300,Alexandre Dias Faria
+Problema,JDD-1807611,1918633,P2 - Critico | JDD-1790921 - Pastas de Redes Indisponíveis para várias áreas,760827,759205,Paralização,Resolvido,2025-01-29T11:23:43.000-0300,2025-10-06T10:30:27.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1777011,1886783,MELHORIA: Hyperion - Automatizar a criação de membros FY 4.4.5 na dimensão LOJA da aplicação PLANCOM,760193,744744,Média,Em análise,2025-01-02T12:09:17.000-0300,2025-10-06T11:23:01.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1213172,1296368,PROBLEMA: Agenda deveria ser PC mas a etiqueta sai FPR,742584,745052,Paralização,Fechado,2023-11-29T11:57:03.000-0300,2025-10-06T09:32:39.000-0300,
+Problema,JDD-1177126,1259086,DOCK: Chargeback/Pré arbitragem de transações parceladas - ELO,757991,751455,Muito Baixa,Em análise,2023-11-06T14:58:46.000-0300,2025-10-06T11:35:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-744724,805999,"EBS - RI - Relatório ""Relatorio de dados do RI - em TXT - PERNAMBUCANAS"" - Incluir informações da PEFISA - Melhoria",700423,706737,Baixa,Aguardando solução,2023-01-26T10:18:06.000-0300,2025-10-06T22:08:04.000-0300,Alexandre Dias Faria
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-10-06T22:16:23.000-0300,Alexandre Dias Faria
+Problema,JDD-589890,642731,EBS - RI - Relatorio de dados do RI - em TXT - PERNAMBUCANAS,935560,742220,Baixa,Resolvido,2022-10-13T18:05:07.000-0300,2025-10-06T22:00:12.000-0300,
+Problema,JDD-517534,566022,PROBLEMA: EBS [AP] - Cadastro Funcionários - Integração dos dados do funcionário,700423,742220,Média,Em análise,2022-08-26T17:09:40.000-0300,2025-10-06T21:20:46.000-0300,Alexandre Dias Faria

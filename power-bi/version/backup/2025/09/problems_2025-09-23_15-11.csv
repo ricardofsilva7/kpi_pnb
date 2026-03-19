@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2074031,2197647,ID de Problema - Sharepoint Balanço de caixa e Publicações interna com erro 500,200377,200377,Média,Em análise,2025-09-22T10:48:39.000-0300,2025-09-23T09:59:16.000-0300,Alexandre Dias Faria
+Problema,JDD-2072102,2195571,PROBLEMA: ALTSA - Erro no recebimento RFID pela loja,756931,715521,Alta,Em análise,2025-09-19T12:27:03.000-0300,2025-09-23T15:07:29.000-0300,Alexandre Dias Faria
+Problema,JDD-2070334,2193664,PROBLEMA: SYNCHRO - Obrigação Fiscal - Problemas de geração na pontuação de CFOP e NCM,743762,715521,Média,Em análise,2025-09-17T17:40:50.000-0300,2025-09-23T14:58:34.000-0300,Alexandre Dias Faria
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-23T08:52:09.000-0300,Alexandre Dias Faria
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Em análise,2025-08-15T14:12:10.000-0300,2025-09-23T14:26:11.000-0300,Alexandre Dias Faria
+Problema,JDD-1978297,2095168,Melhoria Contínua | Junho/2025 | BDPDVEX | Processo exadata_vmcluster_vcp,701857,760827,Média,Em análise,2025-06-27T14:57:23.000-0300,2025-09-23T14:43:01.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1864456,1977684,LG | #AI | Integração LG X ALTSA ,,742583,Muito Baixa,Aberto,2025-03-19T17:47:41.000-0300,2025-09-23T11:15:24.000-0300,Alexandre Dias Faria

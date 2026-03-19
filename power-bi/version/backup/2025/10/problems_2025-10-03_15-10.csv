@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2079166,2203329,CADOC 3060 - Informações categorizadas nos percentis de forma indevida,,750795,Muito Baixa,Aberto,2025-09-26T17:09:36.000-0300,2025-10-03T10:36:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Aberto,2025-09-26T07:03:40.000-0300,2025-10-03T12:00:30.000-0300,Cezar Azevedo Florio
+Problema,JDD-2063737,2186333,P2 - Crítico | JDD-2063050 - Falha de notas autorizadas pela Sefaz não estão retornando como autorizadas no Altsa,714428,760827,Baixa,Em análise,2025-09-11T10:11:55.000-0300,2025-10-03T10:20:44.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em análise,2025-09-04T17:10:29.000-0300,2025-10-03T10:17:07.000-0300,Cezar Azevedo Florio
+Problema,JDD-1974508,2091212,[PROBLEMA] APP INDISPONIVEL APÓS ATUALIZAÇÃO - PALMEIRAS,935538,745011,Média,Aberto,2025-06-24T17:46:25.000-0300,2025-10-03T11:39:28.000-0300,Cezar Azevedo Florio
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-10-03T11:42:35.000-0300,Alexandre Dias Faria
+Problema,JDD-1928598,2043864,Investigação | OCSPJIRPRDAP02,760827,759205,Baixa,Fechado,2025-05-15T10:45:12.000-0300,2025-10-03T10:28:03.000-0300,

@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-10-06T10:45:51.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-06T10:10:07.000-0300,Alexandre Dias Faria
+Problema,JDD-2061115,2183542,[PROBLEMA] FALHA DESCONTO DA PRIMEIRA COMPRA ,,935538,Média,Aberto,2025-09-09T09:31:19.000-0300,2025-10-06T09:11:43.000-0300,Victor Soares Assuncao
+Problema,JDD-1952659,2068767,Análise de Recorrência | Alertas GCP,743812,759205,Baixa,Em análise,2025-06-05T13:55:46.000-0300,2025-10-06T10:33:38.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1939609,2055277,[PROBLEMA] Problema do Balance  - TTR referente ao HUB 01 ,935538,743812,Baixa,Em análise,2025-05-23T20:53:33.000-0300,2025-10-06T10:37:55.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1807611,1918633,P2 - Critico | JDD-1790921 - Pastas de Redes Indisponíveis para várias áreas,760827,759205,Paralização,Resolvido,2025-01-29T11:23:43.000-0300,2025-10-06T10:30:27.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1213172,1296368,PROBLEMA: Agenda deveria ser PC mas a etiqueta sai FPR,742584,745052,Paralização,Fechado,2023-11-29T11:57:03.000-0300,2025-10-06T09:32:39.000-0300,

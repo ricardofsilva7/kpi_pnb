@@ -1,0 +1,22 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-09-29T11:00:00.000-0300,Alexandre Dias Faria
+Problema,JDD-2079166,2203329,CADOC 3060 - Informações categorizadas nos percentis de forma indevida,,750795,Paralização,Aberto,2025-09-26T17:09:36.000-0300,2025-09-29T16:49:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071884,2195418,TSPLUS indisponível,743022,760963,Alta,Em análise,2025-09-19T10:14:15.000-0300,2025-09-29T12:23:42.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2067649,2190480,Reset Token,936065,760963,Muito Baixa,Aberto,2025-09-15T15:35:18.000-0300,2025-09-29T16:01:34.000-0300,Victor Soares Assuncao
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-09-29T17:23:37.000-0300,Alexandre Dias Faria
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-29T09:47:42.000-0300,Alexandre Dias Faria
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-09-29T10:10:44.000-0300,Alexandre Dias Faria
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Em análise,2025-08-15T14:12:10.000-0300,2025-09-29T17:41:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1967970,2084398,[Caso: 04057192] Controle de datas,751297,751297,Baixa,Fechado,2025-06-18T09:56:56.000-0300,2025-09-29T16:16:03.000-0300,Victor Soares Assuncao
+Problema,JDD-1960011,2076256,PROBLEMA: Agenda PC com containers Predists vinculados não permite recusa.,715991,715991,Alta,Em análise,2025-06-11T14:33:52.000-0300,2025-09-29T17:03:42.000-0300,Alexandre Dias Faria
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-09-29T09:40:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1856997,1970022,PROBLEMA: EBS - AI Aprovação Tela DDV,700423,754234,Baixa,Aberto,2025-03-13T11:45:26.000-0300,2025-09-29T23:53:52.000-0300,Alexandre Dias Faria
+Problema,JDD-1811896,1923071,Cancelamento  do processo cec1600p,,749414,Alta,Aberto,2025-02-03T09:02:58.000-0300,2025-09-29T12:07:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-09-29T17:20:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1786171,1896253,Lentidão no processo cvd1101p,,742218,Alta,Aberto,2025-01-10T02:59:03.000-0300,2025-09-29T12:07:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1051290,1127344,PROBLEMA: ALTSA - Estoque - DIVERGÊNCIA DE ESTOQUE CEC2226P,753376,742218,Média,Em análise,2023-08-08T17:01:03.000-0300,2025-09-29T15:52:31.000-0300,Alexandre Dias Faria
+Problema,JDD-985554,1058958,ALTSA - Planejamento - Lentidão no processo cpc5020p,,749414,Alta,Aberto,2023-06-27T08:00:06.000-0300,2025-09-29T12:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-09-29T23:55:20.000-0300,Alexandre Dias Faria
+Problema,JDD-645241,701361,ALTSA - Planejamento - Erro  no processo cpc5070p,,742926,Alta,Aberto,2022-11-21T00:49:12.000-0300,2025-09-29T12:11:08.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-517534,566022,EBS - AP - Cadastro Funcionários - Integração dos dados do funcionário,700423,742220,Média,Aberto,2022-08-26T17:09:40.000-0300,2025-09-29T23:15:48.000-0300,Alexandre Dias Faria
+Problema,JDD-376748,414803,PROBLEMA: ALTSA - [Saídas] Cancelamento do processo csc1040p,,742218,Alta,Aberto,2022-05-23T16:57:32.000-0300,2025-09-29T10:44:48.000-0300,Alexandre Dias Faria

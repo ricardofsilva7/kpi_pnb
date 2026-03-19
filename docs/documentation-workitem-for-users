@@ -1,0 +1,132 @@
+# Documentação do Dashboard de Work Items – Gestão Operacional de TI
+
+---
+
+## 1. O que esse dashboard responde 🎯
+
+- Quantos itens estão **em andamento, concluídos ou parados**?  
+- Qual o **tempo médio de execução** dos trabalhos?  
+- Quais **squads ou tribos** concentram maior volume de demandas?  
+- Onde estão os **gargalos do fluxo de desenvolvimento**?  
+- Como evoluiu o **WIP (Work in Progress)** ao longo do tempo?
+
+---
+
+## 2. Principais Vantagens 🚀
+
+- **Visão completa do fluxo operacional da TI**: acompanhamento de tarefas, histórias e falhas do Jira.  
+- **Indicadores automáticos de eficiência**: aging médio, tempo de ciclo e taxa de conclusão.  
+- **Monitoramento por time e prioridade**: análise segmentada por tribo, squad, aliança e criticidade.  
+- **Histórico consolidado e incremental**: atualizações diárias e comparativos temporais.  
+- **Interface intuitiva**: painéis separados por *status*, *tipo de item* e *time*.  
+
+---
+
+## 3. Impacto para a Gestão 📈
+
+- **Gestão visual e estratégica**: indicadores de aging e WIP ajudam a detectar gargalos.  
+- **Apoio à priorização**: foco em tarefas com maior tempo em fila ou impacto.  
+- **Produtividade mensurável**: análise de throughput (itens concluídos por período).  
+- **Transparência e governança**: dados rastreáveis e versionados automaticamente.  
+
+---
+
+## 4. Estrutura do Dashboard
+
+### Dashboard Geral – Work Items  
+- **KPIs principais**:  
+  - Eficiência de Fluxo
+  - Lead Time - Percentil 85%
+  - Status Backlog
+  - Bloqueios & Falhas
+- **Gráficos**:  
+  - Dispersão de Aging (por status e tempo em fila)  
+  - Dispersão de Lead Time 
+  - Gráfico de Barras com Vazão Semanal
+  - Prioridades por Situação  
+- **Filtros disponíveis**:  
+  - Data (mês/ano)  
+  - Tipo de Item (História, Tarefa, Falha)  
+  - Squad / Tribo / Aliança  
+
+
+📊 *Layout intuitivo, com indicadores no topo e visuais de fluxo e aging logo abaixo.*
+
+---
+
+### Dashboard Detalhado – Status e Aging  
+- Gráfico de dispersão com **posição dos itens por tempo em andamento**.  
+- Identificação de **status críticos** (*Ready for QA*, *Parking Lot*, etc.).  
+- Análise de aging individual (cada ponto representa um item Jira).  
+- Foco em **itens em andamento ou bloqueados**.
+
+![dashboard-workitem](/docs/assets/imgs/workitem-dashboard.png)
+
+---
+
+## 5. Frequência de Atualização 🔄
+
+Os dados do dashboard são atualizados automaticamente **3 vezes ao dia** via automação (n8n → Bitbucket → Power BI):
+
+| Horário | Tipo de Atualização |
+|----------|--------------------|
+| 08h00 | Carga incremental (RangeStart/RangeEnd) |
+| 12h00 | Carga incremental |
+| 16h00 | Carga incremental |
+
+🧠 *A cada execução, o fluxo busca apenas dados modificados no período definido, otimizando o desempenho e reduzindo o tempo de processamento.*
+
+![n8n](/docs/assets/imgs/n8n-workitem.png)
+
+---
+
+## 6. Estrutura de Dados (visão simplificada)
+
+| Tipo | Nome da Tabela | Função |
+|------|----------------|--------|
+| **Fato** | Fato_WorkItems | Registra todos os itens (chaves, status, datas, aging) |
+| **Dimensão** | Dim_Calendário | Base temporal (dia, mês, ano) |
+| **Dimensão** | Dim_Situação | Mapeamento dos status do Jira |
+| **Dimensão** | Dim_TipoDeItem | Classificação do tipo (História, Tarefa, Falha) |
+| **Dimensão** | Dim_Times | Estrutura de Tribos e Squads |
+| **Dimensão** | Dim_Responsável / Solicitante | Dados de responsáveis e criadores |
+
+📌 Modelo em formato **hibrído**, permitindo análises segmentadas, manutenabilidade e escalabilidade.
+
+![modelling-date](/docs/assets/imgs/model-tables-workitem.png)
+---
+
+## 7. Como Navegar 🧭
+
+1. Use o **menu superior** para selecionar tribo, squad ou tipo de item.  
+2. Clique em **KPIs ou gráficos** para filtrar outras visões automaticamente.  
+3. Utilize os filtros laterais para refinar por data, prioridade ou responsável.  
+4. Passe o mouse sobre os gráficos de dispersão para ver detalhes do item (chave e tempo).  
+
+---
+
+## 8. Benefícios para o Time de TI 🧩
+
+- Acompanhamento visual da execução de sprints e backlog.  
+- Redução do tempo gasto com planilhas manuais.  
+- Melhor comunicação entre squads e áreas de suporte.  
+- Dados rastreáveis e automatizados, integrados ao fluxo do Jira.  
+
+---
+
+## 9. Fontes e Referências  
+
+- **Jira Cloud** – Sistema de registro e acompanhamento dos Work Items.  
+- **n8n Cloud** – Orquestrador das rotinas de extração e carga incremental.  
+- **Bitbucket** – Repositório para versionamento dos CSVs curados e backups das atualizações incrementais  
+- **Power BI Service** – Ambiente de publicação e visualização do dashboard.  
+
+---
+
+## 10. Contato e Suporte 💬  
+
+**Squad Responsável:** Agilidade e Eficiência de Portfólio
+
+📧 *contato interno via Teams ou canal do Slack #time-de-governanca-e-agilidade*  
+
+---

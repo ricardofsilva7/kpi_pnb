@@ -1,0 +1,12 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2086451,2211280,Erro Ativação de Token - Unico (Palmeiras),937647,937647,Média,Resolvido,2025-10-03T17:17:04.000-0300,2025-10-14T09:51:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2073903,2197525,"PROBLEMA: Recebimento utilizando o mesmo container duas vezes, gerando impacto nos números do ALTSA",715991,745052,Média,Em análise,2025-09-22T09:33:09.000-0300,2025-10-14T13:41:16.000-0300,Alexandre Dias Faria
+Problema,JDD-2072102,2195571,PROBLEMA: ALTSA - Erro no recebimento RFID pela loja,756931,715521,Alta,Em análise,2025-09-19T12:27:03.000-0300,2025-10-14T12:15:30.000-0300,Alexandre Dias Faria
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Em análise,2025-09-19T08:22:56.000-0300,2025-10-14T15:08:02.000-0300,Alexandre Dias Faria
+Problema,JDD-2070334,2193664,PROBLEMA: SYNCHRO - Obrigação Fiscal - Problemas de geração na pontuação de CFOP e NCM,743762,715521,Média,Em análise,2025-09-17T17:40:50.000-0300,2025-10-14T14:38:52.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-14T08:49:28.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-10-14T12:19:01.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,751455,751455,Baixa,Resolvido,2025-08-04T14:20:33.000-0300,2025-10-14T09:50:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-10-14T13:37:38.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-14T10:47:22.000-0300,Alexandre Dias Faria
+Problema,JDD-1051290,1127344,PROBLEMA: ALTSA - Estoque - DIVERGÊNCIA DE ESTOQUE CEC2226P,753376,742218,Média,Em análise,2023-08-08T17:01:03.000-0300,2025-10-14T13:50:31.000-0300,Alexandre Dias Faria

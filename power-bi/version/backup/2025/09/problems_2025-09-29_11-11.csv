@@ -1,0 +1,7 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-09-29T11:00:00.000-0300,Alexandre Dias Faria
+Problema,JDD-2076788,2200712,Erro ao acessar VM | SSA,,756143,Média,Aberto,2025-09-24T14:47:43.000-0300,2025-09-29T09:48:18.000-0300,Cezar Azevedo Florio
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-29T09:47:42.000-0300,Alexandre Dias Faria
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-09-29T10:10:44.000-0300,Alexandre Dias Faria
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-09-29T09:40:24.000-0300,Alexandre Dias Faria
+Problema,JDD-376748,414803,PROBLEMA: ALTSA - [Saídas] Cancelamento do processo csc1040p,,742218,Alta,Aberto,2022-05-23T16:57:32.000-0300,2025-09-29T10:44:48.000-0300,Alexandre Dias Faria

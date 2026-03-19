@@ -1,0 +1,4 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2063737,2186333,P2 - Crítico | JDD-2063050 - Falha de notas autorizadas pela Sefaz não estão retornando como autorizadas no Altsa,714428,760827,Baixa,Em análise,2025-09-11T10:11:55.000-0300,2025-10-17T10:17:59.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2034472,2153986,MELHORIA: ALTSA - Permitir remoção da UDA 56 via tela Altsa,,715521,Baixa,Aberto,2025-08-15T15:20:06.000-0300,2025-10-17T15:42:31.000-0300,Alexandre Dias Faria
+Problema,JDD-352609,388970,PROBLEMA: ALTSA - VENDAS - Cancelamento do processo cvx1003p duplicidade no objetivo de vendedor,,743764,Alta,Aberto,2022-05-06T05:43:33.000-0300,2025-10-17T11:22:39.000-0300,Alexandre Dias Faria

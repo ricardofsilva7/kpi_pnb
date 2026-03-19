@@ -1,0 +1,22 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2104627,2230764,Campanhas do Portal EVA ainda não executou ,238425,742575,Alta,Resolvido,2025-10-21T09:44:03.000-0300,2025-10-21T23:07:01.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2097880,2223529,PROBLEMA: SYNCHRO4ME - Lentidão na execução de relatórios,,715521,Baixa,Aberto,2025-10-14T19:15:40.000-0300,2025-10-21T14:08:37.000-0300,Alexandre Dias Faria
+Problema,JDD-2093790,2219058,PROBLEMA: ALTSA - Estoque - Divergência de estoque físico x contábil relacionado a Ajuste de Inventário,700541,715521,Média,Em análise,2025-10-10T16:39:55.000-0300,2025-10-21T13:36:59.000-0300,Alexandre Dias Faria
+Problema,JDD-2088106,2212973,problema de validação pagamento de boleto,,742972,Baixa,Aberto,2025-10-06T11:38:56.000-0300,2025-10-21T16:08:28.000-0300,Cezar Azevedo Florio
+Problema,JDD-2081886,2206330,P1 - Alto Impacto | JDD-2079973 - JDD-2080449 | Falha no serviço de envio de SMS e Pix Out,706856,760827,Média,Em análise,2025-09-30T10:17:04.000-0300,2025-10-21T09:20:25.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2077638,2201568,Análise de Recorrência | Host A-PNB-INFRA - Evento : GCP gkepsd-prd - sda1: Disk I/O Time is High,936281,760827,Média,Aberto,2025-09-25T11:43:31.000-0300,2025-10-21T15:00:07.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Resolvido,2025-09-19T08:22:56.000-0300,2025-10-21T14:04:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2071765,2195158,MELHORIA: ALTSA - Inclusão de travas para não permitir alteração de movimentos já contabilizados,700208,715521,Baixa,Resolvido,2025-09-19T07:37:56.000-0300,2025-10-21T14:25:43.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-21T16:43:24.000-0300,Alexandre Dias Faria
+Problema,JDD-2057777,2179885,PROBLEMA: BEEHOME -  Bot Resultado 2.0,760526,715521,Baixa,Em análise,2025-09-05T11:15:37.000-0300,2025-10-21T14:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-10-21T12:54:22.000-0300,Alexandre Dias Faria
+Problema,JDD-1998575,2116315,[PROBLEMA] AJUSTE PARA CRIAÇÃO DA CONTA MATERA FERIADO,305310,935538,Baixa,Aberto,2025-07-15T15:50:27.000-0300,2025-10-21T16:07:30.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1956986,2073246,[PROBLEMA] TERMO DE ADESÃO SEM ASSINATURA,937228,745011,Muito Baixa,Em análise,2025-06-09T16:52:22.000-0300,2025-10-21T14:24:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-1952659,2068767,Análise de Recorrência | Alertas GCP,743812,759205,Baixa,Em análise,2025-06-05T13:55:46.000-0300,2025-10-21T17:00:16.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1856997,1970022,PROBLEMA: EBS - AI Aprovação Tela DDV,700423,754234,Baixa,Aberto,2025-03-13T11:45:26.000-0300,2025-10-21T08:24:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1837904,1950229,ALTSA -CV Vendia erro no processo cvm1010p ,,754235,Alta,Aberto,2025-02-25T09:55:01.000-0300,2025-10-21T11:08:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-21T15:07:15.000-0300,Alexandre Dias Faria
+Problema,JDD-1778719,1888656,Tabela DIM_DATAS com cmapos desatualizados,,756707,Média,Aberto,2025-01-03T17:20:41.000-0300,2025-10-21T11:09:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1256316,1341119,Cancelamento do processo dwd1084p,,744744,Alta,Aberto,2024-01-02T14:56:47.000-0300,2025-10-21T11:08:41.000-0300,Alexandre Dias Faria
+Problema,JDD-744724,805999,"EBS - RI - Relatório ""Relatorio de dados do RI - em TXT - PERNAMBUCANAS"" - Incluir informações da PEFISA - Melhoria",700423,706737,Baixa,Aguardando solução,2023-01-26T10:18:06.000-0300,2025-10-21T08:11:39.000-0300,Alexandre Dias Faria
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-10-21T08:19:52.000-0300,Alexandre Dias Faria

@@ -1,0 +1,3 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Aberto,2025-09-26T07:03:40.000-0300,2025-09-26T07:04:37.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078506,2202609,[Backend] - Gerar Cartão Virtual - AutenticacaoRequest - Status Code `400`,716501,745012,Média,Aberto,2025-09-26T06:56:16.000-0300,2025-09-26T06:56:54.000-0300,Cezar Azevedo Florio

@@ -1,0 +1,25 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2074430,2198119,Transação app palmeiras ,716501,745012,Muito Baixa,Aberto,2025-09-22T14:45:23.000-0300,2025-09-22T14:45:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-2074031,2197647,Sharepoint - Balanço de caixa e Publicações interna com erro 500,,200377,Média,Aberto,2025-09-22T10:48:39.000-0300,2025-09-22T10:48:45.000-0300,Alexandre Dias Faria
+Problema,JDD-2073972,2197610,Portal de gestão não loga,,935540,Paralização,Aberto,2025-09-22T10:19:08.000-0300,2025-09-22T10:19:40.000-0300,Alexandre Dias Faria
+Problema,JDD-2073903,2197525,"PROBLEMA: Recebimento utilizando o mesmo container duas vezes, gerando impacto nos números do ALTSA",,745052,Média,Aberto,2025-09-22T09:33:09.000-0300,2025-09-22T09:33:14.000-0300,Alexandre Dias Faria
+Problema,JDD-2072305,2195793,DOCK PR -  DATALAKE - DATAFACTORY - ARQUIVO AUTORIZACAO_DETALHES_JDD-2042659,760529,751455,Muito Baixa,Em análise,2025-09-19T15:25:14.000-0300,2025-09-22T14:32:40.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071978,2195460,FUNÇÃO | INSS - Comprometimento da Margem,751658,751658,Média,Resolvido,2025-09-19T11:25:58.000-0300,2025-09-22T12:05:39.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071884,2195418,TSPLUS indisponível,760063,760963,Alta,Aberto,2025-09-19T10:14:15.000-0300,2025-09-22T12:27:27.000-0300,Victor Soares Assuncao
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,745012,745012,Muito Baixa,Aberto,2025-09-17T09:01:20.000-0300,2025-09-22T10:43:42.000-0300,Cezar Azevedo Florio
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-09-22T14:48:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-22T08:33:50.000-0300,Alexandre Dias Faria
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,757991,751455,Muito Baixa,Aberto,2025-09-05T17:40:40.000-0300,2025-09-22T14:30:51.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,,751455,Muito Baixa,Aberto,2025-09-03T11:17:07.000-0300,2025-09-22T14:31:19.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048468,2169562,DOCK PR - Processamento - Compra a vista entrou como parcela - MasterCard_JDD-2015414,757991,751455,Baixa,Aberto,2025-08-27T17:45:29.000-0300,2025-09-22T14:31:48.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048459,2169553,DOCK PR - Transações duplicadas e tardia - ELO - PR JDD-1107386,757991,751455,Baixa,Aberto,2025-08-27T17:41:39.000-0300,2025-09-22T14:32:00.000-0300,Cezar Azevedo Florio
+Problema,JDD-2045508,2166406,DOCK PR- Erro emissão Fatura Pernambucanas Elo Mais_JDD-2019958,751455,751455,Paralização,Resolvido,2025-08-25T16:35:46.000-0300,2025-09-22T14:34:41.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040982,2161517,DOCK PR- Limite - Superior a regra do produto elo mais.,751455,751455,Muito Baixa,Resolvido,2025-08-21T15:52:37.000-0300,2025-09-22T14:35:42.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-09-22T14:36:58.000-0300,Cezar Azevedo Florio
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Em análise,2025-08-15T14:12:10.000-0300,2025-09-22T11:44:12.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-09-22T14:34:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,757991,751455,Baixa,Em análise,2025-08-04T14:20:33.000-0300,2025-09-22T14:36:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-2001894,2119664,DOCK PR- CONTA/CARTAO] Duplicidade de parcelamento,757991,751455,Paralização,Em análise,2025-07-18T09:28:51.000-0300,2025-09-22T14:38:05.000-0300,Cezar Azevedo Florio
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-09-22T14:23:32.000-0300,
+Problema,JDD-1024332,1099215,PROBLEMA: ALTSA - Estoque - Erro no processo  cec3330p,700185,742218,Alta,Em análise,2023-07-20T10:41:26.000-0300,2025-09-22T11:16:01.000-0300,
+Problema,JDD-266188,298899,PROBLEMA: ALTSA - [FINANCEIRO] Correção Status Lote MDC de 991 para 992 ,,742583,Baixa,Em análise,2022-03-04T10:21:50.000-0300,2025-09-22T13:59:01.000-0300,

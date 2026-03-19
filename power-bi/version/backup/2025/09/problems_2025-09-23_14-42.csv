@@ -1,0 +1,6 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2067649,2190480,Reset Token,,760963,Muito Baixa,Aberto,2025-09-15T15:35:18.000-0300,2025-09-15T16:27:40.000-0300,Victor Soares Assuncao
+Problema,JDD-2067230,2190056,Jira - Mensagem de Erro - (30/08 e 03/09),935560,935560,Baixa,Em análise,2025-09-15T11:17:15.000-0300,2025-09-15T12:30:05.000-0300,Camila Patrizzi
+Problema,JDD-1858648,1971765,DOCK - PR - TOMBAMENTO DO SISTEMA IRIS PARA O DOCK CONSOLE ,757991,751455,Baixa,Em análise,2025-03-14T16:42:28.000-0300,2025-09-15T14:01:00.000-0300,
+Problema,JDD-1621986,1722791,Melhoria Contínua | Bloqueio de constantes de usuários PNB,760827,747259,Média,Resolvido,2024-08-28T09:01:58.000-0300,2025-09-15T17:37:35.000-0300,
+Problema,JDD-876266,944460,Lentidão do processo dwi1140o,937803,744744,Alta,Fechado,2023-04-20T08:16:14.000-0300,2025-09-15T12:11:15.000-0300,

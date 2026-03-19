@@ -1,0 +1,17 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-09-16T17:40:20.000-0300,Alexandre Dias Faria
+Problema,JDD-2062734,2185328,PROBLEMA: BEEHOME - Erro no Reset de Senha de Rede,760526,715521,Baixa,Em análise,2025-09-10T12:13:42.000-0300,2025-09-16T15:49:03.000-0300,Alexandre Dias Faria
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,757991,751455,Muito Baixa,Aberto,2025-09-05T17:40:40.000-0300,2025-09-16T10:26:31.000-0300,Cezar Azevedo Florio
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em análise,2025-09-04T17:10:29.000-0300,2025-09-16T14:14:24.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055480,2177230,DOCK PR - Divergência de Status de compra cliente - 20752617_JDD-2041221,751455,751455,Muito Baixa,Resolvido,2025-09-03T14:11:25.000-0300,2025-09-16T17:18:29.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,,751455,Muito Baixa,Aberto,2025-09-03T11:17:07.000-0300,2025-09-16T10:27:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053825,2175406,DOCK PR - Descrição da transação no arquivo da LEEDS para conciliador com erro,751455,751455,Muito Baixa,Resolvido,2025-09-02T11:52:09.000-0300,2025-09-16T10:30:06.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048468,2169562,DOCK PR - Processamento - Compra a vista entrou como parcela - MasterCard_JDD-2015414,757991,751455,Baixa,Aberto,2025-08-27T17:45:29.000-0300,2025-09-16T15:10:04.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048459,2169553,DOCK PR - Transações duplicadas e tardia - ELO - PR JDD-1107386,757991,751455,Baixa,Aberto,2025-08-27T17:41:39.000-0300,2025-09-16T15:10:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-2045508,2166406,DOCK PR- Erro emissão Fatura Pernambucanas Elo Mais_JDD-2019958,757991,751455,Paralização,Em análise,2025-08-25T16:35:46.000-0300,2025-09-16T10:41:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-09-16T10:49:18.000-0300,Cezar Azevedo Florio
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,757991,751455,Baixa,Em análise,2025-08-04T14:20:33.000-0300,2025-09-16T15:47:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-09-16T16:55:00.000-0300,
+Problema,JDD-1932421,2047781,MELHORIA: Extração Matinal de Indicadores de Vendas DW/BI,750974,715521,Média,Em análise,2025-05-19T10:20:49.000-0300,2025-09-16T09:07:36.000-0300,
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-09-16T09:03:51.000-0300,
+Problema,JDD-997089,1070842,Lentidão no processo dwc1195p,937803,744744,Alta,Fechado,2023-07-03T20:45:37.000-0300,2025-09-16T11:05:15.000-0300,

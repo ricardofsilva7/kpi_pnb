@@ -1,0 +1,23 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2088318,2213189,MARCAÇÃO DE PONTO,935540,935540,Média,Em análise,2025-10-06T14:20:55.000-0300,2025-10-13T17:53:49.000-0300,Alexandre Dias Faria
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-10-13T17:22:41.000-0300,Alexandre Dias Faria
+Problema,JDD-2076561,2200432,PROBLEMA:  SYNCHRO - Documentos com cálculos incorretos,743762,715521,Muito Baixa,Em análise,2025-09-24T11:05:12.000-0300,2025-10-13T17:44:20.000-0300,Alexandre Dias Faria
+Problema,JDD-2073972,2197610,Portal de gestão não loga,935540,935540,Paralização,Resolvido,2025-09-22T10:19:08.000-0300,2025-10-13T10:04:33.000-0300,Alexandre Dias Faria
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Em análise,2025-09-19T08:22:56.000-0300,2025-10-13T18:34:27.000-0300,Alexandre Dias Faria
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,757991,751455,Muito Baixa,Em análise,2025-09-03T11:17:07.000-0300,2025-10-13T10:43:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048468,2169562,DOCK PR - Processamento - Compra a vista entrou como parcela - MasterCard_JDD-2015414,757991,751455,Baixa,Em análise,2025-08-27T17:45:29.000-0300,2025-10-13T13:34:10.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-10-13T10:39:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2001894,2119664,DOCK PR- CONTA/CARTAO] Duplicidade de parcelamento,757991,751455,Paralização,Em análise,2025-07-18T09:28:51.000-0300,2025-10-13T13:36:14.000-0300,Cezar Azevedo Florio
+Problema,JDD-1850126,1962707,Melhoria Contínua | Avaliação de Expurgo - Banco SPB,700303,701857,Baixa,Aberto,2025-03-07T14:32:37.000-0300,2025-10-13T11:18:28.000-0300,Cezar Azevedo Florio
+Problema,JDD-1782779,1892801,ALTSA - Vendas - Alteração no relatório CVL0030R ,742967,752644,Baixa,Aberto,2025-01-07T14:37:49.000-0300,2025-10-13T11:16:59.000-0300,Alexandre Dias Faria
+Problema,JDD-1777011,1886783,MELHORIA: Hyperion - Automatizar a criação de membros FY 4.4.5 na dimensão LOJA da aplicação PLANCOM,760193,744744,Média,Aberto,2025-01-02T12:09:17.000-0300,2025-10-13T11:15:14.000-0300,Alexandre Dias Faria
+Problema,JDD-1774906,1884675,EBS - GL - Duplicidade na Contabilização,,754234,Média,Aberto,2024-12-30T10:12:39.000-0300,2025-10-13T11:17:35.000-0300,Alexandre Dias Faria
+Problema,JDD-1310088,1396982,Cancelamento do processo dwv1130p,,744744,Alta,Aberto,2024-02-05T15:05:10.000-0300,2025-10-13T12:09:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1227275,1311011,Altsa - Saídas - Melhoria no processo CSC1930P de Expurgo das Ordens_Saidas,752813,743763,Muito Baixa,Fechado,2023-12-08T09:48:50.000-0300,2025-10-13T17:22:33.000-0300,
+Problema,JDD-1177126,1259086,DOCK: Chargeback/Pré arbitragem de transações parceladas - ELO,757991,751455,Muito Baixa,Em análise,2023-11-06T14:58:46.000-0300,2025-10-13T13:30:45.000-0300,Cezar Azevedo Florio
+Problema,JDD-970131,1043115,Cancelamento do processo ewh1079p,,744744,Alta,Aberto,2023-06-20T10:38:00.000-0300,2025-10-13T12:09:12.000-0300,Alexandre Dias Faria
+Problema,JDD-782807,845934,Cancelamento do processo dwo1110s,,744744,Alta,Aberto,2023-02-20T10:49:54.000-0300,2025-10-13T12:08:58.000-0300,Alexandre Dias Faria
+Problema,JDD-744724,805999,"EBS - RI - Relatório ""Relatorio de dados do RI - em TXT - PERNAMBUCANAS"" - Incluir informações da PEFISA - Melhoria",700423,706737,Baixa,Aguardando solução,2023-01-26T10:18:06.000-0300,2025-10-13T20:44:38.000-0300,Alexandre Dias Faria
+Problema,JDD-725109,785468,#Melhoria - Reprocessamento de Meta,,744744,Média,Aberto,2023-01-13T11:25:59.000-0300,2025-10-13T11:13:36.000-0300,Alexandre Dias Faria
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-10-13T20:45:40.000-0300,Alexandre Dias Faria
+Problema,JDD-645241,701361,ALTSA - Planejamento - Erro  no processo cpc5070p,,742926,Alta,Aberto,2022-11-21T00:49:12.000-0300,2025-10-13T12:08:44.000-0300,Alexandre Dias Faria

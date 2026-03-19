@@ -1,0 +1,3 @@
+﻿Tipo de Item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,De,Para,Alterado em,Marcado,Motivo de Bloqueio
+História,PINFRA-1493,2221675,Reduções GCP - Bases PGSQL Backlevel PRD,JOAO ANTONIO TACONE DE OLIVEIRA,Georg Haendel Reina Werneck Vianna,Média,Em Andamento,2025-10-13T17:25:40.000-0300,2025-10-19T22:02:48.000-0300,Backlog,Selected for Development,2025-10-14T20:47:46.000-0300,,
+História,PINFRA-1493,2221675,Reduções GCP - Bases PGSQL Backlevel PRD,JOAO ANTONIO TACONE DE OLIVEIRA,Georg Haendel Reina Werneck Vianna,Média,Em Andamento,2025-10-13T17:25:40.000-0300,2025-10-19T22:02:48.000-0300,Selected for Development,In Progress,2025-10-17T10:35:35.000-0300,,

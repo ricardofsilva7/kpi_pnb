@@ -1,0 +1,5 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2034506,2154113,MELHORIA: ALTSA - Agenda PC com containers Predists vinculados não permite recusa,700541,715521,Alta,Em análise,2025-08-15T15:36:01.000-0300,2025-09-02T10:57:37.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-09-02T11:50:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1672805,1775768,DOCK - Clearing - Transações sem alteração de status Iris x Bandeira,751455,751455,Paralização,Resolvido,2024-10-02T09:52:09.000-0300,2025-09-02T16:03:23.000-0300,
+Problema,JDD-1045892,1121819,PROBLEMA: ALTSA - Compras - Descrição do Artigo no Altsa Divergente (CAC1000T),752813,749414,Baixa,Resolvido,2023-08-04T10:35:13.000-0300,2025-09-02T11:49:13.000-0300,

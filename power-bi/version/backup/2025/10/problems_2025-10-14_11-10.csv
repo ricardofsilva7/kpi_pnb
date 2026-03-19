@@ -1,0 +1,6 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2086451,2211280,Erro Ativação de Token - Unico (Palmeiras),937647,937647,Média,Resolvido,2025-10-03T17:17:04.000-0300,2025-10-14T09:51:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-14T08:49:28.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,751455,751455,Baixa,Resolvido,2025-08-04T14:20:33.000-0300,2025-10-14T09:50:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-10-14T10:09:07.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-14T10:47:22.000-0300,Alexandre Dias Faria

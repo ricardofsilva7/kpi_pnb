@@ -1,0 +1,10 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2078846,2202961,PROBLEMA: ALTSA - Inventário da loja com divergência nas quantidades arroladas,700541,715521,Média,Aberto,2025-09-26T12:48:01.000-0300,2025-10-02T14:34:15.000-0300,Alexandre Dias Faria
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Em análise,2025-09-26T07:03:40.000-0300,2025-10-02T14:59:47.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078506,2202609,[Backend] - Gerar Cartão Virtual - AutenticacaoRequest - Status Code `400`,716501,745012,Média,Resolvido,2025-09-26T06:56:16.000-0300,2025-10-02T14:57:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-2074430,2198119,Transação app palmeiras ,716501,745012,Muito Baixa,Aberto,2025-09-22T14:45:23.000-0300,2025-10-02T15:02:24.000-0300,Cezar Azevedo Florio
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Em análise,2025-09-17T09:01:20.000-0300,2025-10-02T15:01:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,757991,751455,Muito Baixa,Em análise,2025-09-03T11:17:07.000-0300,2025-10-02T13:34:20.000-0300,Cezar Azevedo Florio
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-10-02T14:45:46.000-0300,Alexandre Dias Faria
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-10-02T11:38:09.000-0300,Alexandre Dias Faria
+Problema,JDD-1213172,1296368,PROBLEMA: Agenda deveria ser PC mas a etiqueta sai FPR,742584,745052,Paralização,Fechado,2023-11-29T11:57:03.000-0300,2025-10-02T12:21:04.000-0300,

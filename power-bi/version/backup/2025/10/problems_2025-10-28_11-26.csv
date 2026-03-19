@@ -1,0 +1,7 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2112117,2239207,Campanhas do Portal EVA ainda não executaram,,742575,Alta,Aberto,2025-10-28T08:51:55.000-0300,2025-10-28T08:51:59.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2105897,2232159,Reset de senha e desbloqueio de usuário,760024,356028,Muito Baixa,Em análise,2025-10-22T09:26:09.000-0300,2025-10-28T10:04:39.000-0300,Alexandre Dias Faria
+Problema,JDD-2076561,2200432,PROBLEMA:  SYNCHRO - Documentos com cálculos incorretos,743762,715521,Muito Baixa,Em análise,2025-09-24T11:05:12.000-0300,2025-10-28T10:13:19.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-28T09:43:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-10-28T10:42:30.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-28T09:38:03.000-0300,Alexandre Dias Faria

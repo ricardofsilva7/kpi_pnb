@@ -1,0 +1,9 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2110742,2237599,[Caso: 04657159] PDV em Loop no estado A RECEBER,,751297,Baixa,Aberto,2025-10-27T09:23:31.000-0300,2025-10-28T14:04:08.000-0300,Victor Soares Assuncao
+Problema,JDD-2107256,2233708,DOCK PR- Retorno 403 na API Vencimentos,757991,751455,Muito Baixa,Em análise,2025-10-23T09:40:04.000-0300,2025-10-28T13:51:14.000-0300,Cezar Azevedo Florio
+Problema,JDD-2105897,2232159,Reset de senha e desbloqueio de usuário,760024,356028,Muito Baixa,Em análise,2025-10-22T09:26:09.000-0300,2025-10-28T10:04:39.000-0300,Alexandre Dias Faria
+Problema,JDD-2076561,2200432,PROBLEMA:  SYNCHRO - Documentos com cálculos incorretos,743762,715521,Muito Baixa,Em análise,2025-09-24T11:05:12.000-0300,2025-10-28T10:13:19.000-0300,Alexandre Dias Faria
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-28T09:43:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-10-28T10:42:30.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-28T09:38:03.000-0300,Alexandre Dias Faria
+Problema,JDD-1755315,1860689,MELHORIA: ALTSA - Redução de Impressão de DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) 121 - CSC0780R \ CSC0781R -  CSC1205T \ CSC4000T \ CSC4001T \ CSC4003T \ CSC4005T ,752813,742218,Baixa,Em análise,2024-12-11T10:49:28.000-0300,2025-10-28T12:02:03.000-0300,Alexandre Dias Faria

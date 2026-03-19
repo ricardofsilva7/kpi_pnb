@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2047043,2168035,DOCK PR - Erro Transação Saque PRODUTOS PEFISA (12 E 13),751455,751455,Paralização,Fechado,2025-08-26T17:30:11.000-0300,2025-09-28T14:18:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2039520,2159913,Investigação | EXPRESSROUTE IN/OUT traffic lower than 0.1 MB/s,760827,760827,Média,Fechado,2025-08-20T14:31:33.000-0300,2025-09-28T15:50:03.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1967970,2084398,[Caso: 04057192] Controle de datas,751297,751297,Baixa,Fechado,2025-06-18T09:56:56.000-0300,2025-09-29T16:16:03.000-0300,Victor Soares Assuncao
+Problema,JDD-1811896,1923071,Cancelamento  do processo cec1600p,,749414,Alta,Aberto,2025-02-03T09:02:58.000-0300,2025-09-29T12:07:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1786171,1896253,Lentidão no processo cvd1101p,,742218,Alta,Aberto,2025-01-10T02:59:03.000-0300,2025-09-29T12:07:41.000-0300,Alexandre Dias Faria
+Problema,JDD-985554,1058958,ALTSA - Planejamento - Lentidão no processo cpc5020p,,749414,Alta,Aberto,2023-06-27T08:00:06.000-0300,2025-09-29T12:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-376748,414803,PROBLEMA: ALTSA - [Saídas] Cancelamento do processo csc1040p,,742218,Alta,Aberto,2022-05-23T16:57:32.000-0300,2025-09-29T10:44:48.000-0300,Alexandre Dias Faria

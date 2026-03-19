@@ -1,0 +1,6 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2062734,2185328,PROBLEMA: BEEHOME - Erro no Reset de Senha de Rede,760526,715521,Baixa,Em análise,2025-09-10T12:13:42.000-0300,2025-09-16T15:49:03.000-0300,Alexandre Dias Faria
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em análise,2025-09-04T17:10:29.000-0300,2025-09-16T14:14:24.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055480,2177230,DOCK PR - Divergência de Status de compra cliente - 20752617_JDD-2041221,751455,751455,Muito Baixa,Resolvido,2025-09-03T14:11:25.000-0300,2025-09-16T17:18:29.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053825,2175406,DOCK PR - Descrição da transação no arquivo da LEEDS para conciliador com erro,751455,751455,Muito Baixa,Resolvido,2025-09-02T11:52:09.000-0300,2025-09-16T10:30:06.000-0300,Cezar Azevedo Florio
+Problema,JDD-997089,1070842,Lentidão no processo dwc1195p,937803,744744,Alta,Fechado,2023-07-03T20:45:37.000-0300,2025-09-16T11:05:15.000-0300,

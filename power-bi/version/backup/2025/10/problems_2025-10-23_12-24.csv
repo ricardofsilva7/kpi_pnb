@@ -1,0 +1,14 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2082034,2206451,[PROBLEMA] FGTS | ONIDATA - Arquivo de Antecipação,,701020,Média,Aberto,2025-09-30T11:52:55.000-0300,2025-10-01T11:38:40.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078846,2202961,PROBLEMA: ALTSA - Inventário da loja com divergência nas quantidades arroladas,756931,715521,Média,Em análise,2025-09-26T12:48:01.000-0300,2025-10-02T15:22:23.000-0300,Alexandre Dias Faria
+Problema,JDD-2078831,2202952,[PROBLEMA] FUNÇÃO | INSS - Portabilidade - Banco Agibank,,751658,Média,Aberto,2025-09-26T12:35:18.000-0300,2025-10-01T11:39:10.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078506,2202609,[Backend] - Gerar Cartão Virtual - AutenticacaoRequest - Status Code `400`,716501,745012,Média,Resolvido,2025-09-26T06:56:16.000-0300,2025-10-02T14:57:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-2072097,2195626,[PROBLEMA] ONIDATA | Código de baixa de cessão incorreto no arquivo 3040 de 07/2025,751658,751658,Baixa,Aguardando solução,2025-09-19T12:24:35.000-0300,2025-10-01T11:38:08.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071884,2195418,TSPLUS indisponível,743022,760963,Alta,Resolvido,2025-09-19T10:14:15.000-0300,2025-10-01T18:34:10.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Em análise,2025-09-17T09:01:20.000-0300,2025-10-02T15:01:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-2025964,2144991,[PROBLEMA] ONIDATA | FGTS - Falha em crédito e reserva não cancelada na Caixa,751658,751658,Baixa,Aguardando solução,2025-08-08T12:46:51.000-0300,2025-10-01T11:37:46.000-0300,Cezar Azevedo Florio
+Problema,JDD-2025959,2144987,[PROBLEMA] ONIDATA | COBRANSAAS - Erro Creliq - Pagamento parcial,751658,751658,Baixa,Aguardando solução,2025-08-08T12:40:12.000-0300,2025-10-01T11:37:37.000-0300,Cezar Azevedo Florio
+Problema,JDD-1977932,2094746,[PROBLEMA] ONIDATA | FGTS - Cliente com Reserva não recebeu valor em conta,751658,744404,Baixa,Aguardando solução,2025-06-27T10:41:04.000-0300,2025-10-01T11:37:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-1932515,2047884,"[PROBLEMA] ONIDATA | CP - BAIXA ONLINE - STATUS ""Duplicado""",751658,744404,Baixa,Em solução definitiva,2025-05-19T10:52:20.000-0300,2025-10-01T11:37:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-1928670,2044006,[PROBLEMA] ONIDATA | CP - TELA DUPLICADOS ,751658,744404,Baixa,Em solução definitiva,2025-05-15T11:11:48.000-0300,2025-10-01T11:37:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-1672805,1775768,DOCK - Clearing - Transações sem alteração de status Iris x Bandeira,751455,751455,Paralização,Fechado,2024-10-02T09:52:09.000-0300,2025-10-02T16:07:03.000-0300,

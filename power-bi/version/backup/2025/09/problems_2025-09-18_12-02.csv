@@ -1,0 +1,7 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2070874,2194183,Erro Veloe - Chamada Callback,,937647,Média,Aberto,2025-09-18T10:53:11.000-0300,2025-09-18T10:53:44.000-0300,Cezar Azevedo Florio
+Problema,JDD-2061378,2183822,[CADASTRO - ALTERAÇÃO] Alteração de endereço/ não reconhece cep - 0825868470529,751455,751455,Muito Baixa,Resolvido,2025-09-09T12:50:22.000-0300,2025-09-18T10:02:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-18T08:47:59.000-0300,Alexandre Dias Faria
+Problema,JDD-1996610,2114215,PROBLEMA: Alteração de POs via RIB Não Geram Mensagem de APPOINTHDRMOD para o RMS,715991,753468,Média,Em análise,2025-07-14T11:10:05.000-0300,2025-09-18T10:12:59.000-0300,Alexandre Dias Faria
+Problema,JDD-1960011,2076256,PROBLEMA: Agenda PC com containers Predists vinculados não permite recusa.,715991,715991,Alta,Em análise,2025-06-11T14:33:52.000-0300,2025-09-18T10:14:13.000-0300,
+Problema,JDD-319370,354233,ALTSA -LOGíSTICA -Melhoria Erro gerar Nota Fiscal NF de SAída,937803,743875,Média,Em solução definitiva,2022-04-12T11:39:11.000-0300,2025-09-18T08:45:12.000-0300,

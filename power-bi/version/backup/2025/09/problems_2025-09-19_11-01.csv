@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2071884,2195418,TSPLUS indisponível,,760963,Alta,Aberto,2025-09-19T10:14:15.000-0300,2025-09-19T10:14:21.000-0300,Victor Soares Assuncao
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Aberto,2025-09-19T08:22:56.000-0300,2025-09-19T08:25:35.000-0300,Alexandre Dias Faria
+Problema,JDD-2071765,2195158,MELHORIA: ALTSA - Inclusão de travas para não permitir alteração de movimentos já contabilizados,700208,715521,Baixa,Aberto,2025-09-19T07:37:56.000-0300,2025-09-19T08:26:02.000-0300,Alexandre Dias Faria
+Problema,JDD-1932421,2047781,MELHORIA: Extração Matinal de Indicadores de Vendas DW/BI,750974,715521,Média,Resolvido,2025-05-19T10:20:49.000-0300,2025-09-19T09:52:33.000-0300,
+Problema,JDD-1555072,1652178,P2 - Crítico | JDD-1553707 | Falha ao exportar querys do Discovery,701857,747259,Média,Aguardando solução,2024-07-01T17:09:03.000-0300,2025-09-19T10:08:54.000-0300,
+Problema,JDD-266188,298899,ALTSA - FINANCEIRO -Correção Status Lote MDC de 991 para 992 ,,742583,Baixa,Em análise,2022-03-04T10:21:50.000-0300,2025-09-19T08:35:38.000-0300,
+Problema,JDD-206758,237227,#MELHORIA# Atualização do LINX | Comitê,700196,742583,Média,Aguardando solução,2022-01-19T11:41:41.000-0300,2025-09-19T07:55:28.000-0300,

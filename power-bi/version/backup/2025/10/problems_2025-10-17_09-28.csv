@@ -1,0 +1,13 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2086451,2211280,Erro Ativação de Token - Unico (Palmeiras),937647,937647,Média,Resolvido,2025-10-03T17:17:04.000-0300,2025-10-14T09:51:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2072102,2195571,PROBLEMA: ALTSA - Erro no recebimento RFID pela loja,756931,715521,Alta,Em análise,2025-09-19T12:27:03.000-0300,2025-10-14T12:15:30.000-0300,Alexandre Dias Faria
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Em análise,2025-09-19T08:22:56.000-0300,2025-10-14T15:08:02.000-0300,Alexandre Dias Faria
+Problema,JDD-2070334,2193664,PROBLEMA: SYNCHRO - Obrigação Fiscal - Problemas de geração na pontuação de CFOP e NCM,743762,715521,Média,Em análise,2025-09-17T17:40:50.000-0300,2025-10-14T14:38:52.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-10-14T12:19:01.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,751455,751455,Baixa,Resolvido,2025-08-04T14:20:33.000-0300,2025-10-14T09:50:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2009772,2127970,[PROBLEMA] INDISPONIBILIDADE AO ENVIAR CARTÃO PARA IMPRESSÃO,751455,935538,Paralização,Em análise,2025-07-25T09:44:41.000-0300,2025-10-14T19:12:42.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-14T10:47:22.000-0300,Alexandre Dias Faria
+Problema,JDD-1755315,1860689,MELHORIA: ALTSA - Redução de Impressão de DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) 121 - CSC0780R \ CSC0781R -  CSC1205T \ CSC4000T \ CSC4001T \ CSC4003T \ CSC4005T ,743764,742218,Baixa,Em análise,2024-12-11T10:49:28.000-0300,2025-10-14T19:53:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1595473,1694866,MELHORIA: ALTSA - Recebimento - CTRC-Frete com mais de uma entrega vinculada-ERRO valores_Contabeis (CRC5050T),743764,742583,Alta,Em análise,2024-08-07T10:52:34.000-0300,2025-10-14T20:01:14.000-0300,Alexandre Dias Faria
+Problema,JDD-1469016,1562987,ALTSA - Saída - Redução de Impressão de DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) 121,700541,742218,Muito Baixa,Fechado,2024-05-06T17:39:26.000-0300,2025-10-14T19:53:24.000-0300,
+Problema,JDD-1051290,1127344,PROBLEMA: ALTSA - Estoque - DIVERGÊNCIA DE ESTOQUE CEC2226P,753376,742218,Média,Em análise,2023-08-08T17:01:03.000-0300,2025-10-14T13:50:31.000-0300,Alexandre Dias Faria

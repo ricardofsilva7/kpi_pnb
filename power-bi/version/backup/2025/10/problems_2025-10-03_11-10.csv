@@ -1,0 +1,5 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2079166,2203329,CADOC 3060 - Informações categorizadas nos percentis de forma indevida,,750795,Muito Baixa,Aberto,2025-09-26T17:09:36.000-0300,2025-10-03T10:36:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-2063737,2186333,P2 - Crítico | JDD-2063050 - Falha de notas autorizadas pela Sefaz não estão retornando como autorizadas no Altsa,714428,760827,Baixa,Em análise,2025-09-11T10:11:55.000-0300,2025-10-03T10:20:44.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em análise,2025-09-04T17:10:29.000-0300,2025-10-03T10:17:07.000-0300,Cezar Azevedo Florio
+Problema,JDD-1928598,2043864,Investigação | OCSPJIRPRDAP02,760827,759205,Baixa,Fechado,2025-05-15T10:45:12.000-0300,2025-10-03T10:28:03.000-0300,

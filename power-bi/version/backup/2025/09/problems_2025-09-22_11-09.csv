@@ -1,0 +1,6 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2074031,2197647,Sharepoint - Balanço de caixa e Publicações interna com erro 500,,200377,Média,Aberto,2025-09-22T10:48:39.000-0300,2025-09-22T10:48:45.000-0300,Alexandre Dias Faria
+Problema,JDD-2073972,2197610,Portal de gestão não loga,,935540,Paralização,Aberto,2025-09-22T10:19:08.000-0300,2025-09-22T10:19:40.000-0300,Alexandre Dias Faria
+Problema,JDD-2073903,2197525,"PROBLEMA: Recebimento utilizando o mesmo container duas vezes, gerando impacto nos números do ALTSA",,745052,Média,Aberto,2025-09-22T09:33:09.000-0300,2025-09-22T09:33:14.000-0300,Alexandre Dias Faria
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,745012,745012,Muito Baixa,Aberto,2025-09-17T09:01:20.000-0300,2025-09-22T10:43:42.000-0300,Cezar Azevedo Florio
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-22T08:33:50.000-0300,Alexandre Dias Faria

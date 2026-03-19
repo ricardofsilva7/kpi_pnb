@@ -1,0 +1,14 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2081886,2206330,P1 - Alto Impacto | JDD-2079973 - JDD-2080449 | Falha no serviço de envio de SMS e Pix Out,,760827,Média,Aberto,2025-09-30T10:17:04.000-0300,2025-09-30T11:07:18.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Aberto,2025-09-26T07:03:40.000-0300,2025-09-30T07:22:14.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078506,2202609,[Backend] - Gerar Cartão Virtual - AutenticacaoRequest - Status Code `400`,716501,745012,Média,Aberto,2025-09-26T06:56:16.000-0300,2025-09-30T07:18:11.000-0300,Cezar Azevedo Florio
+Problema,JDD-2074430,2198119,Transação app palmeiras ,716501,745012,Muito Baixa,Aberto,2025-09-22T14:45:23.000-0300,2025-09-30T07:20:05.000-0300,Cezar Azevedo Florio
+Problema,JDD-2072305,2195793,DOCK PR -  DATALAKE - DATAFACTORY - ARQUIVO AUTORIZACAO_DETALHES_JDD-2042659,760529,751455,Muito Baixa,Em análise,2025-09-19T15:25:14.000-0300,2025-09-30T09:20:09.000-0300,Cezar Azevedo Florio
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Aberto,2025-09-17T09:01:20.000-0300,2025-09-30T07:21:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Em análise,2025-08-15T14:12:10.000-0300,2025-09-30T09:41:59.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-09-30T10:23:22.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,757991,751455,Baixa,Em análise,2025-08-04T14:20:33.000-0300,2025-09-30T10:11:48.000-0300,Cezar Azevedo Florio
+Problema,JDD-1960011,2076256,PROBLEMA: Agenda PC com containers Predists vinculados não permite recusa.,715991,715991,Alta,Em análise,2025-06-11T14:33:52.000-0300,2025-09-30T09:44:23.000-0300,Alexandre Dias Faria
+Problema,JDD-1928547,2043837,Alarmes Bacula ,732395,759205,Baixa,Aguardando solução,2025-05-15T10:22:30.000-0300,2025-09-30T10:57:32.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1740425,1845179,PROBLEMA: Container movimentado de RTV para estoque reserva não envia ajuste de RIP -> ATS para o RMS,745052,715991,Média,Em análise,2024-11-28T12:52:18.000-0300,2025-09-30T09:42:38.000-0300,Alexandre Dias Faria
+Problema,JDD-1701101,1804873,DOCK- PROBLEMA ARQUIVO CON_T112  COM ERROS DE CARACTER ESPECIAL,757991,751455,Paralização,Em análise,2024-10-25T09:55:14.000-0300,2025-09-30T11:02:36.000-0300,Cezar Azevedo Florio

@@ -1,0 +1,5 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2072305,2195793,DOCK PR -  DATALAKE - DATAFACTORY - ARQUIVO AUTORIZACAO_DETALHES_JDD-2042659,760529,751455,Muito Baixa,Em análise,2025-09-19T15:25:14.000-0300,2025-10-09T10:19:37.000-0300,Cezar Azevedo Florio
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-09T09:20:41.000-0300,Alexandre Dias Faria
+Problema,JDD-2010114,2128364,DOCK PR - Renegociação incompleta,751455,751455,Muito Baixa,Fechado,2025-07-25T13:46:21.000-0300,2025-10-09T10:49:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1755809,1861215,P2 - Critico | JDD-1751820 | Travamento no banco de dados DW da Oracle | Comitê,754147,755177,Média,Em análise,2024-12-11T15:51:59.000-0300,2025-10-09T10:38:34.000-0300,Alexandre Fonseca Assumpcao Santos

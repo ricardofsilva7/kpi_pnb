@@ -1,0 +1,308 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2107403,2233907,PROBLEMA: Mensagens de ajuste RIP-RIP sendo geradas de forma indevida,,745052,Paralização,Aberto,2025-10-23T11:21:56.000-0300,2025-10-23T11:22:04.000-0300,Alexandre Dias Faria
+Problema,JDD-2107256,2233708,DOCK PR- Retorno 403 na API Vencimentos,757991,751455,Muito Baixa,Em análise,2025-10-23T09:40:04.000-0300,2025-10-23T09:45:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-2106768,2233193,MELHORIA: Ajuste no fluxo de SUGESTÃO DE PEDIDOS ALTSA x PRE-ALOCACAO VIA UPLOAD RMS,,715521,Média,Aberto,2025-10-22T17:34:41.000-0300,2025-10-22T17:34:48.000-0300,Alexandre Dias Faria
+Problema,JDD-2105897,2232159,Reset de senha e desbloqueio de usuário,,356028,Muito Baixa,Aberto,2025-10-22T09:26:09.000-0300,2025-10-22T09:26:14.000-0300,Alexandre Dias Faria
+Problema,JDD-2104627,2230764,Campanhas do Portal EVA ainda não executou ,238425,742575,Alta,Resolvido,2025-10-21T09:44:03.000-0300,2025-10-21T23:07:01.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2099725,2225629,DOCK PR- Cupom sem dados do cliente,757991,751455,Baixa,Em análise,2025-10-16T10:38:33.000-0300,2025-10-22T13:59:18.000-0300,Cezar Azevedo Florio
+Problema,JDD-2097880,2223529,PROBLEMA: SYNCHRO4ME - Lentidão na execução de relatórios,,715521,Baixa,Aberto,2025-10-14T19:15:40.000-0300,2025-10-21T14:08:37.000-0300,Alexandre Dias Faria
+Problema,JDD-2093790,2219058,PROBLEMA: ALTSA - Estoque - Divergência de estoque físico x contábil relacionado a Ajuste de Inventário,700541,715521,Média,Em análise,2025-10-10T16:39:55.000-0300,2025-10-21T13:36:59.000-0300,Alexandre Dias Faria
+Problema,JDD-2093323,2218490,Campanhas do Portal EVA não estão executando,238425,742575,Média,Resolvido,2025-10-10T10:31:20.000-0300,2025-10-10T11:45:34.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2090124,2215177,Erros cupons 2D ,,721542,Baixa,Aberto,2025-10-07T17:41:03.000-0300,2025-10-07T20:02:29.000-0300,Victor Soares Assuncao
+Problema,JDD-2089655,2214727,DOCK PR - Transações debito (LEEDS) não enviadas no arquivo do DataLake ,757991,751455,Muito Baixa,Em análise,2025-10-07T14:04:54.000-0300,2025-10-07T14:10:47.000-0300,Cezar Azevedo Florio
+Problema,JDD-2088318,2213189,MARCAÇÃO DE PONTO,935540,935540,Média,Em análise,2025-10-06T14:20:55.000-0300,2025-10-15T14:12:17.000-0300,Alexandre Dias Faria
+Problema,JDD-2088106,2212973,problema de validação pagamento de boleto,,742972,Baixa,Aberto,2025-10-06T11:38:56.000-0300,2025-10-21T16:08:28.000-0300,Cezar Azevedo Florio
+Problema,JDD-2086451,2211280,Erro Ativação de Token - Unico (Palmeiras),937647,937647,Média,Resolvido,2025-10-03T17:17:04.000-0300,2025-10-14T09:51:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2082034,2206451,[PROBLEMA] FGTS | ONIDATA - Arquivo de Antecipação,,701020,Média,Aberto,2025-09-30T11:52:55.000-0300,2025-10-01T11:38:40.000-0300,Cezar Azevedo Florio
+Problema,JDD-2081886,2206330,P1 - Alto Impacto | JDD-2079973 - JDD-2080449 | Falha no serviço de envio de SMS e Pix Out,706856,760827,Média,Em análise,2025-09-30T10:17:04.000-0300,2025-10-21T09:20:25.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-10-13T17:22:41.000-0300,Alexandre Dias Faria
+Problema,JDD-2079166,2203329,CADOC 3060 - Informações categorizadas nos percentis de forma indevida,,750795,Muito Baixa,Aberto,2025-09-26T17:09:36.000-0300,2025-10-03T10:36:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078846,2202961,PROBLEMA: ALTSA - Inventário da loja com divergência nas quantidades arroladas,756931,715521,Média,Em análise,2025-09-26T12:48:01.000-0300,2025-10-02T15:22:23.000-0300,Alexandre Dias Faria
+Problema,JDD-2078831,2202952,[PROBLEMA] FUNÇÃO | INSS - Portabilidade - Banco Agibank,,751658,Média,Aberto,2025-09-26T12:35:18.000-0300,2025-10-01T11:39:10.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Aberto,2025-09-26T07:03:40.000-0300,2025-10-16T16:46:02.000-0300,Cezar Azevedo Florio
+Problema,JDD-2078506,2202609,[Backend] - Gerar Cartão Virtual - AutenticacaoRequest - Status Code `400`,716501,745012,Média,Resolvido,2025-09-26T06:56:16.000-0300,2025-10-02T14:57:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-2077638,2201568,Análise de Recorrência | Host A-PNB-INFRA - Evento : GCP gkepsd-prd - sda1: Disk I/O Time is High,936281,760827,Média,Aberto,2025-09-25T11:43:31.000-0300,2025-10-21T15:00:07.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2076561,2200432,PROBLEMA:  SYNCHRO - Documentos com cálculos incorretos,743762,715521,Muito Baixa,Em análise,2025-09-24T11:05:12.000-0300,2025-10-13T17:44:20.000-0300,Alexandre Dias Faria
+Problema,JDD-2074430,2198119,[PROBLEMA] Transação app palmeiras ,716501,745012,Muito Baixa,Aberto,2025-09-22T14:45:23.000-0300,2025-10-08T11:58:06.000-0300,Cezar Azevedo Florio
+Problema,JDD-2074031,2197647,ID de Problema - Sharepoint Balanço de caixa e Publicações interna com erro 500,200377,200377,Média,Em análise,2025-09-22T10:48:39.000-0300,2025-10-22T08:37:13.000-0300,Alexandre Dias Faria
+Problema,JDD-2073972,2197610,Portal de gestão não loga,935540,935540,Paralização,Resolvido,2025-09-22T10:19:08.000-0300,2025-10-13T10:04:33.000-0300,Alexandre Dias Faria
+Problema,JDD-2073903,2197525,"PROBLEMA: Recebimento utilizando o mesmo container duas vezes, gerando impacto nos números do ALTSA",745052,745052,Média,Resolvido,2025-09-22T09:33:09.000-0300,2025-10-22T13:04:07.000-0300,Alexandre Dias Faria
+Problema,JDD-2072305,2195793,DOCK PR -  DATALAKE - DATAFACTORY - ARQUIVO AUTORIZACAO_DETALHES_JDD-2042659,760529,751455,Muito Baixa,Em análise,2025-09-19T15:25:14.000-0300,2025-10-09T10:19:37.000-0300,Cezar Azevedo Florio
+Problema,JDD-2072102,2195571,PROBLEMA: ALTSA - Erro no recebimento RFID pela loja,756931,715521,Alta,Em análise,2025-09-19T12:27:03.000-0300,2025-10-14T12:15:30.000-0300,Alexandre Dias Faria
+Problema,JDD-2072097,2195626,[PROBLEMA] ONIDATA | Código de baixa de cessão incorreto no arquivo 3040 de 07/2025,751658,751658,Baixa,Aguardando solução,2025-09-19T12:24:35.000-0300,2025-10-01T11:38:08.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071978,2195460,FUNÇÃO | INSS - Comprometimento da Margem,751658,751658,Média,Fechado,2025-09-19T11:25:58.000-0300,2025-10-22T12:05:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2071884,2195418,TSPLUS indisponível,743022,760963,Alta,Resolvido,2025-09-19T10:14:15.000-0300,2025-10-01T18:34:10.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Resolvido,2025-09-19T08:22:56.000-0300,2025-10-21T14:04:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2071765,2195158,MELHORIA: ALTSA - Inclusão de travas para não permitir alteração de movimentos já contabilizados,700208,715521,Baixa,Resolvido,2025-09-19T07:37:56.000-0300,2025-10-21T14:25:43.000-0300,Alexandre Dias Faria
+Problema,JDD-2070874,2194183,Erro Veloe - Chamada Callback,937647,937647,Média,Resolvido,2025-09-18T10:53:11.000-0300,2025-09-25T16:16:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-2070334,2193664,PROBLEMA: SYNCHRO - Obrigação Fiscal - Problemas de geração na pontuação de CFOP e NCM,743762,715521,Média,Em análise,2025-09-17T17:40:50.000-0300,2025-10-14T14:38:52.000-0300,Alexandre Dias Faria
+Problema,JDD-2070103,2193348,Atualização Biblioteca APP - Autopass,761473,937647,Média,Em solução definitiva,2025-09-17T15:19:00.000-0300,2025-10-15T09:28:24.000-0300,Cezar Azevedo Florio
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Em análise,2025-09-17T09:01:20.000-0300,2025-10-02T15:01:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-22T16:57:08.000-0300,Alexandre Dias Faria
+Problema,JDD-2063737,2186333,P2 - Crítico | JDD-2063050 - Falha de notas autorizadas pela Sefaz não estão retornando como autorizadas no Altsa,714428,760827,Baixa,Em análise,2025-09-11T10:11:55.000-0300,2025-10-17T10:17:59.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2061378,2183822,[CADASTRO - ALTERAÇÃO] Alteração de endereço/ não reconhece cep - 0825868470529,751455,751455,Muito Baixa,Fechado,2025-09-09T12:50:22.000-0300,2025-10-18T10:25:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2061115,2183542,[PROBLEMA] FALHA DESCONTO DA PRIMEIRA COMPRA ,,935538,Média,Aberto,2025-09-09T09:31:19.000-0300,2025-10-06T09:11:43.000-0300,Victor Soares Assuncao
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-10-20T10:09:34.000-0300,Alexandre Dias Faria
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,757991,751455,Muito Baixa,Em análise,2025-09-05T17:40:40.000-0300,2025-10-10T14:45:29.000-0300,Cezar Azevedo Florio
+Problema,JDD-2057777,2179885,PROBLEMA: BEEHOME -  Bot Resultado 2.0,760526,715521,Baixa,Em análise,2025-09-05T11:15:37.000-0300,2025-10-21T14:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em solução definitiva,2025-09-04T17:10:29.000-0300,2025-10-16T14:55:32.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055480,2177230,DOCK PR - Divergência de Status de compra cliente - 20752617_JDD-2041221,751455,751455,Muito Baixa,Fechado,2025-09-03T14:11:25.000-0300,2025-10-16T17:43:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,757991,751455,Muito Baixa,Em análise,2025-09-03T11:17:07.000-0300,2025-10-13T10:43:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055047,2176766,DOCK PR - TRANSAÇÕES] JDD-1975145 - complemento,751455,751455,Baixa,Fechado,2025-09-03T10:22:02.000-0300,2025-10-03T17:37:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053825,2175406,DOCK PR - Descrição da transação no arquivo da LEEDS para conciliador com erro,751455,751455,Muito Baixa,Fechado,2025-09-02T11:52:09.000-0300,2025-10-16T10:35:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053799,2175291,[PROBLEMA] INDISPONIBILIDADE AMBIENTE SSA ,748921,935538,Paralização,Resolvido,2025-09-02T11:35:10.000-0300,2025-10-20T17:34:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-10-09T18:25:43.000-0300,Alexandre Dias Faria
+Problema,JDD-2048468,2169562,DOCK PR - Processamento - Compra a vista entrou como parcela - MasterCard_JDD-2015414,757991,751455,Baixa,Em análise,2025-08-27T17:45:29.000-0300,2025-10-13T13:34:10.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048459,2169553,DOCK PR - Transações duplicadas e tardia - ELO - PR JDD-1107386,757991,751455,Baixa,Em análise,2025-08-27T17:41:39.000-0300,2025-10-09T18:15:23.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048355,2169392,DOCK PR - Compra duplicada - Leroy Merlin - Cliente 25976527_JDD-2015015,751455,751455,Baixa,Fechado,2025-08-27T16:36:35.000-0300,2025-10-04T16:39:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2047043,2168035,DOCK PR - Erro Transação Saque PRODUTOS PEFISA (12 E 13),751455,751455,Paralização,Fechado,2025-08-26T17:30:11.000-0300,2025-09-28T14:18:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2046233,2167038,[PROBLEMA] INDISPONIBILIDADE TRANSAÇÕES ON-US,935538,935538,Muito Baixa,Aberto,2025-08-26T09:24:30.000-0300,2025-10-08T08:41:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-2045617,2166382,[Integração LGxALTSA - Obrigatoriedade do PIS],935540,935540,Alta,Resolvido,2025-08-25T17:24:48.000-0300,2025-10-15T12:35:39.000-0300,Alexandre Dias Faria
+Problema,JDD-2045508,2166406,DOCK PR- Erro emissão Fatura Pernambucanas Elo Mais_JDD-2019958,751455,751455,Paralização,Fechado,2025-08-25T16:35:46.000-0300,2025-10-22T14:38:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040982,2161517,DOCK PR- Limite - Superior a regra do produto elo mais.,751455,751455,Muito Baixa,Fechado,2025-08-21T15:52:37.000-0300,2025-10-22T14:38:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-10-13T10:39:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-2039520,2159913,Investigação | EXPRESSROUTE IN/OUT traffic lower than 0.1 MB/s,760827,760827,Média,Fechado,2025-08-20T14:31:33.000-0300,2025-09-28T15:50:03.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2034472,2153986,MELHORIA: ALTSA - Permitir remoção da UDA 56 via tela Altsa,,715521,Baixa,Aberto,2025-08-15T15:20:06.000-0300,2025-10-17T15:42:31.000-0300,Alexandre Dias Faria
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Resolvido,2025-08-15T14:12:10.000-0300,2025-10-07T13:38:17.000-0300,Alexandre Dias Faria
+Problema,JDD-2034251,2153769,MELHORIA: ALTSA - Desenvolvimento de novos relatórios para Logística,752813,715521,Baixa,Em análise,2025-08-15T12:41:17.000-0300,2025-10-21T12:54:22.000-0300,Alexandre Dias Faria
+Problema,JDD-2029823,2149085,FGTS | ONIDATA - PAGAMENTO DE BOLETO (ANTECIPAÇÃO) NÃO EFETIVADO,751658,700349,Baixa,Fechado,2025-08-12T11:00:02.000-0300,2025-10-12T12:14:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2025964,2144991,[PROBLEMA] ONIDATA | FGTS - Falha em crédito e reserva não cancelada na Caixa,751658,751658,Baixa,Aguardando solução,2025-08-08T12:46:51.000-0300,2025-10-01T11:37:46.000-0300,Cezar Azevedo Florio
+Problema,JDD-2025959,2144987,[PROBLEMA] ONIDATA | COBRANSAAS - Erro Creliq - Pagamento parcial,751658,751658,Baixa,Aguardando solução,2025-08-08T12:40:12.000-0300,2025-10-01T11:37:37.000-0300,Cezar Azevedo Florio
+Problema,JDD-2021662,2140558,DOCK PR - Entendimento /correção transações LOGISTA não contabilizadas ,751455,751455,Muito Baixa,Fechado,2025-08-05T14:21:15.000-0300,2025-09-25T12:38:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-2021649,2140549,DOCK PR -  Diferença de Débito e Crédito interface contábil LEEDS de 10/07,751455,751455,Muito Baixa,Fechado,2025-08-05T14:12:52.000-0300,2025-09-25T11:37:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-2021636,2140544,DOCK PR- Transações contabilizadas não localizadas no DataLake Debito (LEEDS),751455,751455,Muito Baixa,Fechado,2025-08-05T14:01:25.000-0300,2025-10-03T18:14:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,751455,751455,Baixa,Resolvido,2025-08-04T14:20:33.000-0300,2025-10-14T09:50:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2012633,2130952,INSS - ARQUIVO DE GLOSA - PROPOSTA: 100007215-5,744404,744404,Baixa,Fechado,2025-07-28T14:36:57.000-0300,2025-09-26T17:14:15.000-0300,Cezar Azevedo Florio
+Problema,JDD-2010114,2128364,DOCK PR - Renegociação incompleta,751455,751455,Muito Baixa,Fechado,2025-07-25T13:46:21.000-0300,2025-10-09T10:49:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-2009772,2127970,[PROBLEMA] INDISPONIBILIDADE AO ENVIAR CARTÃO PARA IMPRESSÃO,751455,935538,Paralização,Em análise,2025-07-25T09:44:41.000-0300,2025-10-14T19:12:42.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-2001894,2119664,DOCK PR- CONTA/CARTAO] Duplicidade de parcelamento,757991,751455,Paralização,Em análise,2025-07-18T09:28:51.000-0300,2025-10-13T13:36:14.000-0300,Cezar Azevedo Florio
+Problema,JDD-1998575,2116315,[PROBLEMA] AJUSTE PARA CRIAÇÃO DA CONTA MATERA FERIADO,305310,935538,Baixa,Aberto,2025-07-15T15:50:27.000-0300,2025-10-21T16:07:30.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1996610,2114215,PROBLEMA: Alteração de POs via RIB Não Geram Mensagem de APPOINTHDRMOD para o RMS,715991,753468,Média,Resolvido,2025-07-14T11:10:05.000-0300,2025-10-20T10:09:43.000-0300,Alexandre Dias Faria
+Problema,JDD-1994818,2112288,[PROBLEMA] CHAVE PIX NÃO DISPONIVEL - APP PALMEIRAS,935121,745011,Média,Aberto,2025-07-11T17:59:49.000-0300,2025-10-08T16:41:50.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1978297,2095168,Melhoria Contínua | Junho/2025 | BDPDVEX | Processo exadata_vmcluster_vcp,760827,760827,Média,Resolvido,2025-06-27T14:57:23.000-0300,2025-09-25T14:46:43.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1977932,2094746,[PROBLEMA] ONIDATA | FGTS - Cliente com Reserva não recebeu valor em conta,751658,744404,Baixa,Aguardando solução,2025-06-27T10:41:04.000-0300,2025-10-01T11:37:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-1974508,2091212,[PROBLEMA] APP INDISPONIVEL APÓS ATUALIZAÇÃO - PALMEIRAS,937228,745011,Média,Em análise,2025-06-24T17:46:25.000-0300,2025-10-15T16:34:44.000-0300,Cezar Azevedo Florio
+Problema,JDD-1967970,2084398,[Caso: 04057192] Controle de datas,751297,751297,Baixa,Fechado,2025-06-18T09:56:56.000-0300,2025-09-29T16:16:03.000-0300,Victor Soares Assuncao
+Problema,JDD-1961042,2077415,[PROBLEMA] APP INDISPONIVEL APÓS ATUALIZAÇÃO - CARMEN STEFFENS,748888,745011,Média,Em análise,2025-06-12T10:17:33.000-0300,2025-09-25T14:34:54.000-0300,Cezar Azevedo Florio
+Problema,JDD-1960011,2076256,PROBLEMA: Agenda PC com containers Predists vinculados não permite recusa.,715991,715991,Alta,Em análise,2025-06-11T14:33:52.000-0300,2025-09-30T09:44:23.000-0300,Alexandre Dias Faria
+Problema,JDD-1959462,2075811,[PROBLEMA] APP INDISPONIVEL APÓS ATUALIZAÇÃO-PEFISA,748888,745011,Média,Em análise,2025-06-11T10:24:02.000-0300,2025-09-25T14:36:04.000-0300,Cezar Azevedo Florio
+Problema,JDD-1957230,2073501,[Caso: 04018582] PDV em Loop no estado A RECEBER,,751297,Baixa,Aberto,2025-06-09T18:31:34.000-0300,2025-09-25T14:37:15.000-0300,Victor Soares Assuncao
+Problema,JDD-1956986,2073246,[PROBLEMA] TERMO DE ADESÃO SEM ASSINATURA,937228,745011,Muito Baixa,Em análise,2025-06-09T16:52:22.000-0300,2025-10-21T14:24:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-1952659,2068767,Análise de Recorrência | Alertas GCP,743812,759205,Baixa,Em análise,2025-06-05T13:55:46.000-0300,2025-10-21T17:00:16.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1952607,2068746,Atualização base CCS ,742970,700303,Baixa,Em análise,2025-06-05T13:08:07.000-0300,2025-09-25T14:38:36.000-0300,Cezar Azevedo Florio
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS e em Filas do UNICOM,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-10-22T16:21:57.000-0300,Alexandre Dias Faria
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-10-22T17:41:12.000-0300,Alexandre Dias Faria
+Problema,JDD-1939609,2055277,[PROBLEMA] Problema do Balance  - TTR referente ao HUB 01 ,935538,743812,Baixa,Em análise,2025-05-23T20:53:33.000-0300,2025-10-06T10:37:55.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1932515,2047884,"[PROBLEMA] ONIDATA | CP - BAIXA ONLINE - STATUS ""Duplicado""",751658,744404,Baixa,Em solução definitiva,2025-05-19T10:52:20.000-0300,2025-10-01T11:37:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-1932421,2047781,MELHORIA: Extração Matinal de Indicadores de Vendas DW/BI,750974,715521,Média,Fechado,2025-05-19T10:20:49.000-0300,2025-10-19T10:21:59.000-0300,
+Problema,JDD-1929316,2044651,PROBLEMA: Atualização versão DFE Manager,743762,743762,Média,Fechado,2025-05-15T17:26:30.000-0300,2025-09-26T09:34:15.000-0300,
+Problema,JDD-1929064,2044351,[PROBLEMA] PEFISA: Upgrade PIX-CORE,700303,752327,Média,Fechado,2025-05-15T15:07:49.000-0300,2025-10-10T12:19:03.000-0300,
+Problema,JDD-1928670,2044006,[PROBLEMA] ONIDATA | CP - TELA DUPLICADOS ,751658,744404,Baixa,Em solução definitiva,2025-05-15T11:11:48.000-0300,2025-10-01T11:37:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-1928598,2043864,Investigação | OCSPJIRPRDAP02,760827,759205,Baixa,Fechado,2025-05-15T10:45:12.000-0300,2025-10-03T10:28:03.000-0300,
+Problema,JDD-1928547,2043837,Alarmes Bacula ,732395,759205,Baixa,Aguardando solução,2025-05-15T10:22:30.000-0300,2025-09-30T10:57:32.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1925695,2040827,PROBLEMA: Container não atualiza status após fechamento e expedição do veículo,,745052,Alta,Aberto,2025-05-13T12:34:29.000-0300,2025-09-25T14:41:28.000-0300,Alexandre Dias Faria
+Problema,JDD-1921717,2036684,Melhoria - Criar/Definir regra para envio e-mail na criação da agenda CRC0180T,,749414,Baixa,Aberto,2025-05-09T12:00:48.000-0300,2025-09-25T14:41:43.000-0300,Alexandre Dias Faria
+Problema,JDD-1920813,2035739,"CONTÁBIL | ONIDATA - Solicitação verificar integração ""Recuperação de receita""",751658,744404,Baixa,Fechado,2025-05-08T16:59:15.000-0300,2025-10-12T11:44:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1918865,2033535,ONIDATA | COBRANSAAS - Renegociação Cancelada - Taxa,751658,744404,Baixa,Fechado,2025-05-07T11:41:28.000-0300,2025-10-05T11:28:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1907632,2022105,Indisponibilidade do ambiente Homologação PDV INTEGRATION SERVICE,731833,702054,Muito Baixa,Em análise,2025-04-25T18:10:59.000-0300,2025-09-25T08:56:41.000-0300,Victor Soares Assuncao
+Problema,JDD-1907229,2021647,ALTSA - Inventário Movimento Antigo Aberto,,749414,Baixa,Aberto,2025-04-25T15:04:57.000-0300,2025-09-25T08:57:58.000-0300,Alexandre Dias Faria
+Problema,JDD-1902412,2016715,Melhoria Contínua | MOTORCF | Locks Aplicação EVA,936685,701857,Média,Em análise,2025-04-22T10:21:07.000-0300,2025-09-25T08:58:15.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1886304,2000186,MAPA DE INVENTARIO GERAL ,,742218,Baixa,Aberto,2025-04-07T17:50:49.000-0300,2025-09-25T08:59:13.000-0300,Alexandre Dias Faria
+Problema,JDD-1884150,1998050,CONTÁBIL | ONIDATA - Solicito avaliação de divergência no movimento març/25,751658,744404,Baixa,Fechado,2025-04-07T08:08:03.000-0300,2025-10-12T11:44:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-1882368,1996086,CSC0740R - CONFERENCIA DO FECHAMENTO DO ESTOQUE - Informações Adicionais do ICMS Substituto,,741859,Baixa,Aberto,2025-04-04T15:09:25.000-0300,2025-09-25T08:59:51.000-0300,Alexandre Dias Faria
+Problema,JDD-1881212,1995042,ALTSA - Melhoria Finanças - Conciliação do Pix,,742095,Média,Aberto,2025-04-03T15:46:03.000-0300,2025-09-26T17:58:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1880168,1994029,ALTSA - Flutuação - Impressão de etiqueta - Flutuação de preço - CXC0070T\CXC0060T ,743764,742218,Baixa,Em análise,2025-04-02T17:49:16.000-0300,2025-09-25T09:01:20.000-0300,Alexandre Dias Faria
+Problema,JDD-1872322,1985896,P2 - Critíco | JDD-1870404 - Falha envio dos arquivos da carga base e das filas de impressão,760827,759205,Média,Resolvido,2025-03-26T09:43:37.000-0300,2025-09-24T11:40:35.000-0300,
+Problema,JDD-1866734,1980130,Lentidão no Processo de Carga de Base,700531,700531,Baixa,Em análise,2025-03-21T11:45:03.000-0300,2025-09-25T14:42:53.000-0300,Victor Soares Assuncao
+Problema,JDD-1864456,1977684,LG | #AI | Integração LG X ALTSA ,,742583,Muito Baixa,Aberto,2025-03-19T17:47:41.000-0300,2025-10-07T12:17:19.000-0300,Alexandre Dias Faria
+Problema,JDD-1863554,1976745,EBS AI PA não esta zerando CIP,706737,754234,Média,Aberto,2025-03-19T09:25:28.000-0300,2025-09-25T14:45:38.000-0300,Alexandre Dias Faria
+Problema,JDD-1858648,1971765,DOCK - PR - TOMBAMENTO DO SISTEMA IRIS PARA O DOCK CONSOLE ,757991,751455,Baixa,Em análise,2025-03-14T16:42:28.000-0300,2025-10-06T11:35:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-1856997,1970022,PROBLEMA: EBS - AI Aprovação Tela DDV,700423,754234,Baixa,Aberto,2025-03-13T11:45:26.000-0300,2025-10-21T08:24:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1852525,1965385,Valores divergentes do Fiscal,,743762,Média,Em análise,2025-03-10T10:57:59.000-0300,2025-09-25T14:46:32.000-0300,Alexandre Dias Faria
+Problema,JDD-1850126,1962707,Melhoria Contínua | Avaliação de Expurgo - Banco SPB,700303,701857,Baixa,Aberto,2025-03-07T14:32:37.000-0300,2025-10-13T11:18:28.000-0300,Cezar Azevedo Florio
+Problema,JDD-1844721,1957208,Cancelamento - Processo cvd1050p - Unable to extend temp segment by 128 in tablespace TEMP,,742218,Alta,Aberto,2025-03-03T08:17:20.000-0300,2025-09-26T17:58:25.000-0300,Alexandre Dias Faria
+Problema,JDD-1840106,1952381,Migração Negrid x Apus Client,,742095,Baixa,Em análise,2025-02-26T19:25:09.000-0300,2025-09-26T17:57:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1840055,1952358,PROBLEMA: Avaliação Purges Tabelas RWMS,742584,742584,Média,Em análise,2025-02-26T18:53:24.000-0300,2025-09-25T14:49:47.000-0300,Alexandre Dias Faria
+Problema,JDD-1837904,1950229,ALTSA -CV Vendia erro no processo cvm1010p ,,754235,Alta,Aberto,2025-02-25T09:55:01.000-0300,2025-10-21T11:08:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1825414,1937318,Calculo de PIS e CONFINS não operações triangulares,,741859,Baixa,Em análise,2025-02-13T17:07:53.000-0300,2025-09-25T14:54:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1820885,1932467,PEFISA: Conciliação Contas Ativas Matera x Bacen,742970,752327,Baixa,Fechado,2025-02-10T14:29:28.000-0300,2025-10-10T09:16:03.000-0300,
+Problema,JDD-1815430,1926745,ALTSA - TESOURARIA - Pesquisa no campo Loja com 3 digitos- TELA CVM1028T,,754235,Alta,Aberto,2025-02-05T15:09:27.000-0300,2025-09-25T14:56:07.000-0300,Alexandre Dias Faria
+Problema,JDD-1815141,1926394,ALTSA - CONTABILIDADE - Locks de tabelas no banco CONTAB - TELA FGC0135T,,754235,Baixa,Aberto,2025-02-05T11:37:12.000-0300,2025-09-25T14:56:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1811896,1923071,Cancelamento  do processo cec1600p,,749414,Alta,Aberto,2025-02-03T09:02:58.000-0300,2025-09-29T12:07:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1811876,1923061,P2 - Crítico | JDD-1810533 - Problema de conexão com o Banco FINAN,760827,759205,Paralização,Resolvido,2025-02-03T08:46:52.000-0300,2025-09-24T11:43:40.000-0300,
+Problema,JDD-1809925,1921064,ALTSA - COMPRAS - Alterar quantidade pedido compra coordenado - CCC0101T,,749414,Média,Aberto,2025-01-31T10:46:02.000-0300,2025-09-25T14:56:53.000-0300,Alexandre Dias Faria
+Problema,JDD-1808851,1920007,ALTSA - PD/IT(interface) -Não Salvar na synchro - LOCK - Tela PDC2010T,,754235,Baixa,Aberto,2025-01-30T11:08:26.000-0300,2025-09-25T14:57:11.000-0300,Alexandre Dias Faria
+Problema,JDD-1807611,1918633,P2 - Critico | JDD-1790921 - Pastas de Redes Indisponíveis para várias áreas,760827,759205,Paralização,Resolvido,2025-01-29T11:23:43.000-0300,2025-10-08T16:13:05.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1804703,1915453,Lançamentos de inventário integram com campos em branco,,743762,Média,Aberto,2025-01-27T10:16:16.000-0300,2025-09-25T14:58:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-21T15:07:15.000-0300,Alexandre Dias Faria
+Problema,JDD-1796744,1907321,Reduções OCI - Bases PROD - Expurga - ALTSA,743763,742095,Média,Em análise,2025-01-20T10:37:45.000-0300,2025-09-26T17:54:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1793948,1904386,ALTSA - MELHORIA - Criar Coluna PEDIDOS_COMPRA_RFID ,743764,742095,Baixa,Aberto,2025-01-16T18:11:00.000-0300,2025-09-25T15:02:36.000-0300,Alexandre Dias Faria
+Problema,JDD-1788800,1898994,Informações da meta de 2024 divergentes,,744744,Média,Aberto,2025-01-13T09:40:29.000-0300,2025-09-26T17:54:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1786780,1896896,"ALTSA - Bonificação - Extração de dados com base nos relatórios de Recebimento Pós, Competência Pós e Saldo Aberto e na elaboração do script com base na tela CZB0060T",,742218,Baixa,Aberto,2025-01-10T14:04:32.000-0300,2025-09-25T15:11:13.000-0300,Alexandre Dias Faria
+Problema,JDD-1786171,1896253,Lentidão no processo cvd1101p,,742218,Alta,Aberto,2025-01-10T02:59:03.000-0300,2025-09-29T12:07:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1783799,1893816,ALTSA - Recebimento - Vinculo de agenda/OR não criado na tabela: cr_rwms_agenda,,742218,Média,Aberto,2025-01-08T11:46:04.000-0300,2025-09-25T15:11:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1782779,1892801,ALTSA - Vendas - Alteração no relatório CVL0030R ,742967,752644,Baixa,Aberto,2025-01-07T14:37:49.000-0300,2025-10-13T11:16:59.000-0300,Alexandre Dias Faria
+Problema,JDD-1778719,1888656,Tabela DIM_DATAS com cmapos desatualizados,,756707,Média,Aberto,2025-01-03T17:20:41.000-0300,2025-10-21T11:09:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1777011,1886783,MELHORIA: Hyperion - Automatizar a criação de membros FY 4.4.5 na dimensão LOJA da aplicação PLANCOM,760193,744744,Média,Aberto,2025-01-02T12:09:17.000-0300,2025-10-13T11:15:14.000-0300,Alexandre Dias Faria
+Problema,JDD-1775473,1885307,[PROBLEMA] Faturas não existentes pelos cpf informados,748921,700303,Muito Baixa,Em análise,2024-12-30T17:54:43.000-0300,2025-09-24T12:21:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-1774906,1884675,EBS - GL - Duplicidade na Contabilização,,754234,Média,Aberto,2024-12-30T10:12:39.000-0300,2025-10-13T11:17:35.000-0300,Alexandre Dias Faria
+Problema,JDD-1762846,1868375,Atividade OCI - Recommendations Advisor SQL ( 2ª onda) - BI - Melhoria,,756707,Média,Em análise,2024-12-17T16:56:29.000-0300,2025-09-24T12:23:50.000-0300,Alexandre Dias Faria
+Problema,JDD-1755809,1861215,P2 - Critico | JDD-1751820 | Travamento no banco de dados DW da Oracle | Comitê,754147,755177,Média,Em análise,2024-12-11T15:51:59.000-0300,2025-10-09T10:38:34.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1755315,1860689,MELHORIA: ALTSA - Redução de Impressão de DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) 121 - CSC0780R \ CSC0781R -  CSC1205T \ CSC4000T \ CSC4001T \ CSC4003T \ CSC4005T ,743764,742218,Baixa,Em análise,2024-12-11T10:49:28.000-0300,2025-10-14T19:53:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1754074,1859435,Atividade OCI segunda fase - Recommendations Advisor SQL - Melhoria,743763,743763,Muito Baixa,Em análise,2024-12-10T12:14:28.000-0300,2025-09-24T12:30:52.000-0300,Alexandre Dias Faria
+Problema,JDD-1749854,1854850,ALTSA - Bonificação/Movimentação - Relatório Diversos,743763,743763,Baixa,Em análise,2024-12-06T15:37:51.000-0300,2025-09-24T12:40:51.000-0300,Alexandre Dias Faria
+Problema,JDD-1744379,1849215,EBS - PA - Projetos de Despesas ALTSA - Melhoria,,706737,Média,Em análise,2024-12-02T17:04:07.000-0300,2025-09-24T12:41:52.000-0300,Alexandre Dias Faria
+Problema,JDD-1740425,1845179,PROBLEMA: Container movimentado de RTV para estoque reserva não envia ajuste de RIP -> ATS para o RMS,745052,715991,Média,Resolvido,2024-11-28T12:52:18.000-0300,2025-10-20T16:31:30.000-0300,Alexandre Dias Faria
+Problema,JDD-1728854,1833189,MELHORIA: Cadastro Fornecedores Importados,743763,754235,Baixa,Em análise,2024-11-18T18:37:54.000-0300,2025-09-24T12:42:46.000-0300,Alexandre Dias Faria
+Problema,JDD-1727619,1832047,Cancelamento no processo cpc5030p,,742218,Alta,Aberto,2024-11-18T09:25:30.000-0300,2025-09-26T17:52:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1701101,1804873,DOCK- PROBLEMA ARQUIVO CON_T112  COM ERROS DE CARACTER ESPECIAL,751455,751455,Paralização,Resolvido,2024-10-25T09:55:14.000-0300,2025-10-07T11:15:49.000-0300,Cezar Azevedo Florio
+Problema,JDD-1694083,1797772,Ordem Transporte - Código da situação do CVR alterado para CT indevidamente.,,741859,Paralização,Aberto,2024-10-19T11:00:47.000-0300,2025-09-24T12:51:09.000-0300,Alexandre Dias Faria
+Problema,JDD-1689805,1793368,ALTSA - RECEBIMENTO - Retirada da limitação da Cota para Agendamentos via Portal - Melhoria,743764,743764,Alta,Em análise,2024-10-16T09:31:20.000-0300,2025-09-24T12:51:30.000-0300,Alexandre Dias Faria
+Problema,JDD-1682032,1785526,ALTSA - Recebimento - CRC1300T - Contabilização de NE - Mais de uma condição de pagamento encontrada - Tabela: condicoes_pagamento,,742218,Média,Em análise,2024-10-09T17:56:31.000-0300,2025-09-24T12:51:54.000-0300,Alexandre Dias Faria
+Problema,JDD-1681783,1785262,CME0505T - Tela relatório RATEADOR - UNICOM,,754235,Baixa,Aberto,2024-10-09T15:37:57.000-0300,2025-09-24T12:53:23.000-0300,Alexandre Dias Faria
+Problema,JDD-1672805,1775768,DOCK - Clearing - Transações sem alteração de status Iris x Bandeira,751455,751455,Paralização,Fechado,2024-10-02T09:52:09.000-0300,2025-10-02T16:07:03.000-0300,
+Problema,JDD-1663424,1766155,"OTM \ Integração - entrega de loja parametrizado como Pick Up(Campo: STOPTYPE ), tabela: TMP_SHIPMENTSTOP em vez de D = DELIVERY",,742218,Média,Aberto,2024-09-24T18:04:40.000-0300,2025-09-24T12:55:36.000-0300,Alexandre Dias Faria
+Problema,JDD-1655832,1758343,Ajuste de Numero de documento fiscal,,742513,Média,Aberto,2024-09-18T15:14:35.000-0300,2025-09-24T12:56:02.000-0300,Alexandre Dias Faria
+Problema,JDD-1643020,1744835,HYPERION - Arquivo Carga ALINC - Melhoria,744744,756707,Média,Aberto,2024-09-09T14:51:25.000-0300,2025-09-24T13:16:12.000-0300,Alexandre Dias Faria
+Problema,JDD-1636080,1737472,ALTSA - Artigos\Cadastro - Troca nível entre departamento - Melhoria,743764,742218,Muito Baixa,Em análise,2024-09-04T10:42:40.000-0300,2025-09-24T13:16:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1621986,1722791,Melhoria Contínua | Bloqueio de constantes de usuários PNB,760827,747259,Média,Fechado,2024-08-28T09:01:58.000-0300,2025-10-15T17:49:59.000-0300,
+Problema,JDD-1621294,1722087,ALTSA - TRANSPORTES - CRC5050T - CRC0590T - CKT0035T- CKC1000T- Histórico EDI,,754235,Baixa,Aberto,2024-08-27T16:34:09.000-0300,2025-09-24T13:17:43.000-0300,Alexandre Dias Faria
+Problema,JDD-1617999,1718818,ALTSA - Saídas - Lentidão Retorno SEFAZ - Notas chegam no DFe Manager - controle_nfe - Tela: CSC4001T,,741859,Alta,Aberto,2024-08-24T16:55:48.000-0300,2025-09-24T13:18:21.000-0300,Alexandre Dias Faria
+Problema,JDD-1615891,1716531,ALTSA - Distribuição/Alocação - Artigo Aparece na aba de pedido distribuído - CDC1530T,743764,742218,Média,Em análise,2024-08-22T19:19:29.000-0300,2025-09-24T13:18:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1610265,1710593,ALTSA - RH - Erro no processo rhi0000p - ORA-24792: cannot mix,,754235,Alta,Aberto,2024-08-19T11:27:09.000-0300,2025-09-26T17:52:06.000-0300,Alexandre Dias Faria
+Problema,JDD-1608056,1708377, ALTSA - BONIFICAÇÃO CZB0201T - RELATORIOS BONIFACAÇÃO / MOVIMENTAÇÃO,,754235,Baixa,Aberto,2024-08-16T17:34:08.000-0300,2025-09-24T13:20:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1595473,1694866,MELHORIA: ALTSA - Recebimento - CTRC-Frete com mais de uma entrega vinculada-ERRO valores_Contabeis (CRC5050T),743764,742583,Alta,Em análise,2024-08-07T10:52:34.000-0300,2025-10-14T20:01:14.000-0300,Alexandre Dias Faria
+Problema,JDD-1573379,1671469,ALTSA - SCE/EQUALS Vendas por cartão de terceiros duplicados,,743764,Média,Aberto,2024-07-18T16:25:45.000-0300,2025-09-24T13:21:36.000-0300,Alexandre Dias Faria
+Problema,JDD-1567170,1664919,"PROBLEMA: Erro durante a execução do batch noturno, na execução do pre-generate ou generate forecast",,701931,Muito Baixa,Aberto,2024-07-12T12:15:36.000-0300,2025-09-24T13:23:11.000-0300,Alexandre Dias Faria
+Problema,JDD-1562275,1659849,ALTSA - INVENTÁRIO CIR6060R - Linha de Telefonia não aparece nos relatórios - Melhoria,743763,754235,Baixa,Em análise,2024-07-08T16:06:16.000-0300,2025-09-24T13:24:16.000-0300,Alexandre Dias Faria
+Problema,JDD-1559637,1657088,ALTSA - Gestão de Acesso - Locks de bancos ,,754235,Média,Aberto,2024-07-05T10:35:18.000-0300,2025-09-24T13:25:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1556283,1653395,[PROBLEMA] Erro de Sistema (96) ao Realizar Transações,748921,751297,Média,Resolvido,2024-07-02T15:47:05.000-0300,2025-09-24T14:30:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-1555072,1652178,P2 - Crítico | JDD-1553707 | Falha ao exportar querys do Discovery,700196,747259,Média,Aguardando solução,2024-07-01T17:09:03.000-0300,2025-09-25T10:22:20.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1549125,1646001,PROBLEMA: ALTSA - Cadastro TAG_RFID_ARTIGO duplicado,700541,742218,Baixa,Resolvido,2024-06-26T10:47:55.000-0300,2025-09-26T14:06:43.000-0300,Alexandre Dias Faria
+Problema,JDD-1545670,1642350,Cancelamento do processo its0002p-1,,743762,Média,Aberto,2024-06-24T09:41:09.000-0300,2025-09-26T17:51:46.000-0300,Alexandre Dias Faria
+Problema,JDD-1519844,1615815,Altsa - Alocação - Pedido não migrou para fase 40,,742926,Baixa,Aberto,2024-06-07T14:39:47.000-0300,2025-09-24T14:27:43.000-0300,Alexandre Dias Faria
+Problema,JDD-1517146,1613119,DAG cancelamentos_seguros em atraso (Processo em atraso),937803,749309,Alta,Resolvido,2024-06-06T06:54:23.000-0300,2025-09-26T12:04:40.000-0300,
+Problema,JDD-1513291,1608882,DAG termometro_pfin (Failed),937803,749309,Alta,Resolvido,2024-06-04T05:36:38.000-0300,2025-09-26T12:02:09.000-0300,
+Problema,JDD-1507619,1603323,ALTSA - TRANSPORTES - Artigos duplicados na ordem de saída,,749414,Alta,Aberto,2024-05-31T11:41:32.000-0300,2025-09-24T14:28:32.000-0300,Alexandre Dias Faria
+Problema,JDD-1506480,1602107,Job - CD - Alocação - Cancelamento no processo cdc1520p - Tabela: tmp_artigos_aloc_rsrv_pedido - ORA-01438: value larger than specified precision allowed for this column,,742218,Alta,Aberto,2024-05-30T10:02:16.000-0300,2025-10-18T05:22:50.000-0300,Alexandre Dias Faria
+Problema,JDD-1489426,1584423,Cancelamento do processo its1405p,,743762,Média,Aberto,2024-05-20T17:31:40.000-0300,2025-09-25T14:09:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1479788,1574083,ALTSA - Transporte - DESCRIÇÃO DO ERRO: REMANEJAMENTO_ENTRE_LOJAS: Tipo Veículo com problemas -> f_valida_tipo_veiculo. Verificar o cadastro - Tabela: Veiculos,,742218,Paralização,Aberto,2024-05-14T12:55:04.000-0300,2025-09-24T16:06:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1473440,1567542,Transferencia de Arquivos,706737,706737,Média,Aberto,2024-05-09T11:39:12.000-0300,2025-09-24T17:56:08.000-0300,Alexandre Dias Faria
+Problema,JDD-1469016,1562987,ALTSA - Saída - Redução de Impressão de DANFE (Documento Auxiliar da Nota Fiscal Eletrônica) 121,700541,742218,Muito Baixa,Fechado,2024-05-06T17:39:26.000-0300,2025-10-14T19:53:24.000-0300,
+Problema,JDD-1442980,1535979,Lentidão nas telas do Altsa,936684,754235,Muito Baixa,Em análise,2024-04-19T12:16:06.000-0300,2025-09-24T17:56:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1436506,1529127,PEFISA: Rotina  Cancelamento Conta Banking,742967,752327,Média,Aguardando solução,2024-04-16T14:53:50.000-0300,2025-09-26T17:50:48.000-0300,Cezar Azevedo Florio
+Problema,JDD-1430471,1522896,ALTSA - PD/IT(interface) -Não Salvar na synchro - Tela PDC2010T,,754235,Média,Aberto,2024-04-12T17:38:44.000-0300,2025-09-24T17:58:29.000-0300,Alexandre Dias Faria
+Problema,JDD-1401647,1493302,#MELHORIA - POPULAR CAMPO REF. A VALORES DE ICMS REF. NFe DE COMBUSTIVEL_022024_DOF E IDF,,742513,Paralização,Aberto,2024-03-28T16:05:34.000-0300,2025-09-24T17:59:05.000-0300,Alexandre Dias Faria
+Problema,JDD-1384234,1474677,ALTSA - Neogrid/Portal fornecedores - XML não recebido,,742926,Baixa,Aberto,2024-03-19T17:52:16.000-0300,2025-09-26T17:50:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1383653,1473885,SEFAZ - Saídas - Sefaz não autorizando a emissão de NF - Mensagem SOAP inválida( DFe ) - SYN000 - Erro nao catalogado na legislacao vigente - SYN007 - Tente solicitar novamente a emissão desta NFe ao SEFAZ,,742218,Média,Aberto,2024-03-19T13:52:24.000-0300,2025-09-24T18:24:15.000-0300,Alexandre Dias Faria
+Problema,JDD-1373492,1463301,#Melhoria do processo de fechamento de lojas,752288,752288,Média,Aberto,2024-03-13T16:20:34.000-0300,2025-09-26T17:50:25.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1358096,1447329,ALTSA - ARTIGO Cadastro - CAC1035T- Alteração de cor dentro do sortimento - Melhoria,937803,742926,Baixa,Resolvido,2024-03-05T16:32:56.000-0300,2025-09-26T09:59:22.000-0300,
+Problema,JDD-1356516,1445568,ALTSA - VENDAS -Divergencia das vendas realizadas por vendedor.,,741859,Média,Aberto,2024-03-04T18:44:59.000-0300,2025-09-24T18:27:46.000-0300,Alexandre Dias Faria
+Problema,JDD-1338280,1426463,ALTSA - VENDAS/PDVEX -Analise para alteracao dos cenarios do ODI do assunto de ATD para conexao com o Banco PDVEX,700541,753376,Muito Baixa,Em análise,2024-02-22T17:28:40.000-0300,2025-09-24T18:28:16.000-0300,Alexandre Dias Faria
+Problema,JDD-1325835,1413485,ALTSA - Compras\Cadastro - Ajuste de Marcas em lote. Tabela ARTIGOS - Tela CAC1000T,,742218,Baixa,Aberto,2024-02-15T15:16:58.000-0300,2025-09-24T18:30:19.000-0300,Alexandre Dias Faria
+Problema,JDD-1324069,1411752,ALTSA - VENDAS - Carga em massa de Objetivos de Vendas Mensal - Melhoria,,741859,Média,Aberto,2024-02-14T15:39:57.000-0300,2025-09-24T18:30:35.000-0300,Alexandre Dias Faria
+Problema,JDD-1321438,1409064,Carga automática tabela dim_fech_prod_fnc - DW_PRODUTOS_FINANCEIROS,,742095,Alta,Aberto,2024-02-12T14:33:47.000-0300,2025-09-26T17:49:55.000-0300,Alexandre Dias Faria
+Problema,JDD-1310088,1396982,Cancelamento do processo dwv1130p,,744744,Alta,Aberto,2024-02-05T15:05:10.000-0300,2025-10-13T12:09:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1276306,1361981,ALTSA - Recebimento\Saídas - MDFE com duplicidade por erro operacional de encerramento indevido,,742926,Média,Aberto,2024-01-15T17:47:54.000-0300,2025-09-24T18:31:13.000-0300,Alexandre Dias Faria
+Problema,JDD-1275468,1361214,Cancelamento no cpc5050p,754235,749414,Alta,Aberto,2024-01-15T12:37:37.000-0300,2025-09-26T17:49:23.000-0300,Alexandre Dias Faria
+Problema,JDD-1257329,1342155,ALTSA - ADM de Transportes - CKL0161T - Emissão de NF transferência entre lojas - Artigos INATIVOS,743764,742926,Baixa,Em análise,2024-01-03T10:21:09.000-0300,2025-09-24T18:31:12.000-0300,Alexandre Dias Faria
+Problema,JDD-1256316,1341119,Cancelamento do processo dwd1084p,,744744,Alta,Aberto,2024-01-02T14:56:47.000-0300,2025-10-21T11:08:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1245517,1329978,"ALTSA - SEGURANÇA - Grants, Acesso ao Banco e Perfis: Impactos na Utilização da Aplicação ",,754235,Média,Em análise,2023-12-21T17:17:03.000-0300,2025-09-24T18:31:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1242348,1326807,ALTSA\SUPMIC - Compras\Saídas - Erro Migra - Reinstalação do SetDef - PPC0010T - CLC6440T - CIC1040T,743022,742218,Média,Em análise,2023-12-19T15:20:28.000-0300,2025-09-26T17:48:03.000-0300,Alexandre Dias Faria
+Problema,JDD-1237812,1322061,ALTSA - Recebimento\Saídas - NF em duplicidade na tabela MDFE_NOTAS_FISCAIS - CSC4011T,,742218,Média,Aberto,2023-12-15T14:27:28.000-0300,2025-09-24T18:37:39.000-0300,Alexandre Dias Faria
+Problema,JDD-1227275,1311011,Altsa - Saídas - Melhoria no processo CSC1930P de Expurgo das Ordens_Saidas,752813,743763,Muito Baixa,Fechado,2023-12-08T09:48:50.000-0300,2025-10-13T17:22:33.000-0300,
+Problema,JDD-1224685,1308241,Altsa - Financeiro - Divergência de Valores do borderô  - MOVTOS_CREDITO_CELULAR - FNR0060R,,742926,Média,Aberto,2023-12-06T15:39:04.000-0300,2025-09-24T18:39:11.000-0300,Alexandre Dias Faria
+Problema,JDD-1224011,1307540,P2 - Crítico | JDD-1222937 | Falha em operação no SPB Renda Fixa,760827,747259,Média,Fechado,2023-12-06T10:39:09.000-0300,2025-09-26T10:05:15.000-0300,
+Problema,JDD-1213172,1296368,PROBLEMA: Agenda deveria ser PC mas a etiqueta sai FPR,742584,745052,Paralização,Fechado,2023-11-29T11:57:03.000-0300,2025-10-06T09:32:39.000-0300,
+Problema,JDD-1209962,1292990,ALTSA #Melhoria#PD/Cadastro - PDC2010T - FORNECEDOR PDC2010T - Erro contas banco,,742218,Média,Aberto,2023-11-27T15:16:17.000-0300,2025-09-24T18:39:41.000-0300,Alexandre Dias Faria
+Problema,JDD-1194360,1276880,ALTSA - Alocação - Tela de Distribuição Manual Não Considera Grupo Restritivo CDC0580T - CDC0570T,,742218,Média,Aberto,2023-11-17T07:54:21.000-0300,2025-09-24T18:40:01.000-0300,Alexandre Dias Faria
+Problema,JDD-1177126,1259086,DOCK: Chargeback/Pré arbitragem de transações parceladas - ELO,757991,751455,Muito Baixa,Em análise,2023-11-06T14:58:46.000-0300,2025-10-13T13:30:45.000-0300,Cezar Azevedo Florio
+Problema,JDD-1168085,1249138,ALTSA - RECEBIMENTO : COMERCIALIZAÇÃO - ERRO DE RECUSA DE NOTA FISCAL,743764,742218,Alta,Em análise,2023-10-30T19:28:59.000-0300,2025-09-24T18:41:42.000-0300,Alexandre Dias Faria
+Problema,JDD-1155451,1235942,ALTSA - Saídas - Impressão de DANFE não liberada para algumas notas - Não existem DANFES a serem gerado/impressos. Favor verificar!,,742218,Baixa,Aberto,2023-10-23T07:30:43.000-0300,2025-09-24T18:42:37.000-0300,Alexandre Dias Faria
+Problema,JDD-1127238,1206621,ALTSA - Compras - Compradora não consegue editar pedido que busca na tela CCC0101T,,742218,Média,Aberto,2023-10-03T05:47:39.000-0300,2025-09-24T18:43:15.000-0300,Alexandre Dias Faria
+Problema,JDD-1126974,1206277,ALTSA - Vendas/Saídas - Inclusão de NF no movimento de vendas - Tela: CVM1032T \ CSC0300T,,742926,Média,Aberto,2023-10-02T18:50:49.000-0300,2025-09-24T18:51:25.000-0300,Alexandre Dias Faria
+Problema,JDD-1117125,1195934,ALTSA - Saídas -  CVR não gerado por falta de cadastro do FRETE no OTM,,742218,Muito Baixa,Aberto,2023-09-26T10:42:18.000-0300,2025-09-24T18:51:46.000-0300,Alexandre Dias Faria
+Problema,JDD-1099297,1177324,P1 - Alto Impacto | JDD-1095529 | Cancelamentos em massa por timeout,760827,747259,Média,Resolvido,2023-09-13T11:03:23.000-0300,2025-10-07T09:03:23.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1097367,1175277,ALTSA - DISTRIBUIÇÃO -Cancelamento no processo cdc1010p,,749414,Alta,Aberto,2023-09-12T08:30:47.000-0300,2025-09-26T17:47:20.000-0300,Alexandre Dias Faria
+Problema,JDD-1075686,1152789,Melhoria Contínua | Falha de segurança PDVEX,700531,747259,Média,Em análise,2023-08-25T17:45:34.000-0300,2025-09-25T10:28:46.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1065040,1141616,ALTSA/RWMS - Recebimento - OR do Pós-vendas sem dados do recebimento no retorno para o ALTSA - Telas: CRC1380T \ CRC1230T  ,743764,742218,Baixa,Em análise,2023-08-18T08:28:25.000-0300,2025-09-24T18:53:49.000-0300,Alexandre Dias Faria
+Problema,JDD-1063699,1140259,P1 - Alto Impacto | JDD-1062758 | Servidor SPO1FSVW001 indisponível,732412,747259,Média,Aguardando solução,2023-08-17T10:41:02.000-0300,2025-09-24T18:54:39.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1051290,1127344,PROBLEMA: ALTSA - Estoque - DIVERGÊNCIA DE ESTOQUE CEC2226P,753376,742218,Média,Em análise,2023-08-08T17:01:03.000-0300,2025-10-14T13:50:31.000-0300,Alexandre Dias Faria
+Problema,JDD-1045892,1121819,PROBLEMA: ALTSA - Compras - Descrição do Artigo no Altsa Divergente (CAC1000T),752813,749414,Baixa,Fechado,2023-08-04T10:35:13.000-0300,2025-09-26T09:03:16.000-0300,
+Problema,JDD-1039173,1114741, ALTSA - PLANEJAMENTO -Lentidão do processo cpk0080p,,749414,Alta,Aberto,2023-07-31T08:32:50.000-0300,2025-09-26T17:47:03.000-0300,Alexandre Dias Faria
+Problema,JDD-1034632,1110035,ALTSA - MERCANTIL -Lentidão no processo cme1015p,,749414,Alta,Aberto,2023-07-27T07:34:55.000-0300,2025-09-26T17:46:49.000-0300,Alexandre Dias Faria
+Problema,JDD-1033614,1108953,PROBLEMA: EBS - OM - Transferencia EBS x RMS,700423,706737,Baixa,Fechado,2023-07-26T14:16:48.000-0300,2025-10-12T21:27:03.000-0300,
+Problema,JDD-1028816,1103838,ALTSA - Saídas - Dois bols diferentes para um destino em uma remessa dentro do RWMS(erro no Rwms),743764,742218,Média,Em análise,2023-07-24T06:35:47.000-0300,2025-09-24T18:57:12.000-0300,Alexandre Dias Faria
+Problema,JDD-1024332,1099215,PROBLEMA: ALTSA - Estoque - Erro no processo  cec3330p,700185,742218,Alta,Em análise,2023-07-20T10:41:26.000-0300,2025-09-30T15:03:57.000-0300,Alexandre Dias Faria
+Problema,JDD-1024104,1098877,BI - Divergência de saldo ORCDESP x BI - Conta Fornecedor 211151102,,744744,Média,Em análise,2023-07-20T08:58:09.000-0300,2025-09-26T17:45:37.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1000827,1075017,ALTSA - Distribuição - Lentidão no processo cdc3100p,,749414,Alta,Aberto,2023-07-06T08:02:39.000-0300,2025-09-26T17:45:37.000-0300,Alexandre Dias Faria
+Problema,JDD-996318,1070124,ALTSA - Artigos -JOB: Lentidão no  cac0200p,,742926,Alta,Aberto,2023-07-03T14:03:01.000-0300,2025-09-26T17:45:20.000-0300,Alexandre Dias Faria
+Problema,JDD-992364,1066027,ALTSA - Planejamento - Lentidão no processo cpc5030p ,,742926,Alta,Aberto,2023-06-30T09:15:11.000-0300,2025-09-26T17:45:04.000-0300,Alexandre Dias Faria
+Problema,JDD-985556,1058959,ALTSA - Planejamento - Lentidão no  cpc5050p,754235,749414,Alta,Aberto,2023-06-27T08:02:19.000-0300,2025-09-26T17:44:50.000-0300,Alexandre Dias Faria
+Problema,JDD-985554,1058958,ALTSA - Planejamento - Lentidão no processo cpc5020p,,749414,Alta,Aberto,2023-06-27T08:00:06.000-0300,2025-09-29T12:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-970131,1043115,Cancelamento do processo ewh1079p,,744744,Alta,Aberto,2023-06-20T10:38:00.000-0300,2025-10-13T12:09:12.000-0300,Alexandre Dias Faria
+Problema,JDD-964853,1037727,ALTSA - Recebimento - INTEGRAÇÃO RWMS E ALTSA DIVERGENTE - CRC4310T,743764,742218,Baixa,Aguardando solução,2023-06-16T11:02:32.000-0300,2025-09-24T22:01:18.000-0300,Alexandre Dias Faria
+Problema,JDD-962449,1035140,ALTSA #Melhoria#RECEBIMENTO - Incluir no report CRC3100R os campos valor base Pis/Cofins com os valores de Pis e  Cofins,743764,743764,Baixa,Em análise,2023-06-14T17:50:09.000-0300,2025-09-24T22:01:57.000-0300,Alexandre Dias Faria
+Problema,JDD-957148,1029368,ALTSA - Estoque - Cancelamento no processo cec1234p - deadlock detected while waiting for resource,,742218,Alta,Aberto,2023-06-12T06:35:18.000-0300,2025-09-24T22:02:58.000-0300,Alexandre Dias Faria
+Problema,JDD-927404,998396,ALTSA - Vendas - Cancelamento do processo cvd1000p,,749414,Alta,Aberto,2023-05-24T09:10:42.000-0300,2025-09-24T22:03:31.000-0300,Alexandre Dias Faria
+Problema,JDD-923766,994576,ALTSA - Segurança - Término com Erro do processo psc0040p - Connect failed because target host or object does not exist,,742218,Alta,Aberto,2023-05-22T10:30:41.000-0300,2025-09-26T17:31:47.000-0300,Alexandre Dias Faria
+Problema,JDD-920951,991683,ALTSA #Melhoria#RECEBIMENTO/PI - Adequação MP 1.159/2023,743764,742926,Alta,Em análise,2023-05-19T14:12:41.000-0300,2025-09-24T22:03:45.000-0300,Alexandre Dias Faria
+Problema,JDD-918359,988932,Lentidão no processo cac1120p,743763,742218,Alta,Em análise,2023-05-18T08:14:25.000-0300,2025-09-26T17:31:01.000-0300,Alexandre Dias Faria
+Problema,JDD-912367,982639,ALTSA - Recebimento - E] O Valor AtribDefUsr %% não é válido. - Falta de criação UDA - xitemudacre,,742218,Alta,Aberto,2023-05-15T08:40:26.000-0300,2025-09-24T22:04:41.000-0300,Alexandre Dias Faria
+Problema,JDD-900928,970742,ALTSA - Vendas - Lentidão do processo cvd1103p,,749414,Alta,Aberto,2023-05-07T03:16:27.000-0300,2025-09-24T22:05:01.000-0300,Alexandre Dias Faria
+Problema,JDD-887152,955847,EBS - RI - Exclusão de nota - Melhoria,,742220,Baixa,Em análise,2023-04-27T17:28:03.000-0300,2025-09-24T22:04:54.000-0300,Alexandre Dias Faria
+Problema,JDD-850231,917236,ALTSA - Cadastro - Inserção de DIFF - CA_ARTIGOS_DECLINACAO \  CA_ARTIGOS_DECLINACAO - CAC1000P,,742218,Alta,Aberto,2023-04-04T17:23:12.000-0300,2025-09-24T22:05:51.000-0300,Alexandre Dias Faria
+Problema,JDD-843716,910616,ALTSA - BUS - Fila AQ$_QT_TDK_S_FORNECEDOR_RMS_E,,742218,Muito Baixa,Aberto,2023-03-31T09:23:40.000-0300,2025-09-24T22:07:01.000-0300,Alexandre Dias Faria
+Problema,JDD-830930,896695,ALTSA - ARTIGOS -Troca de FCI no CNPJ do Artigo,,742926,Baixa,Aberto,2023-03-22T15:29:00.000-0300,2025-09-24T22:07:19.000-0300,Alexandre Dias Faria
+Problema,JDD-829059,894677,EBS - RI - Monitoramento de Notas Fiscais(Tela 3) - Aprovação RI Retenção,935560,742578,Baixa,Fechado,2023-03-21T16:08:59.000-0300,2025-10-18T16:31:59.000-0300,
+Problema,JDD-826611,892201,PROBLEMA: ALTSA - PERNAMB CIDADÃ -Cancelamento do processo pat1000p,,742926,Alta,Aberto,2023-03-20T12:49:12.000-0300,2025-09-26T17:31:01.000-0300,Alexandre Dias Faria
+Problema,JDD-804905,869193,ALTSA - Orçamento Emitator  - Ponta de Preço,,706247,Baixa,Aberto,2023-03-07T16:18:07.000-0300,2025-09-24T22:08:03.000-0300,Alexandre Dias Faria
+Problema,JDD-803191,867323,EBS - GERAL - Monitoramento EBS - Melhoria,,706737,Média,Em análise,2023-03-07T09:06:48.000-0300,2025-09-24T22:08:14.000-0300,Alexandre Dias Faria
+Problema,JDD-801841,865941,ALTSA - Cadastro - Troca do fornecedor de artigos - ,,742218,Média,Aberto,2023-03-06T15:34:20.000-0300,2025-09-24T22:09:21.000-0300,Alexandre Dias Faria
+Problema,JDD-791654,855240,EBS - AP - Alteração do supervisor no RH não surtiu efeito no EBS - Integração ALTSA --> EBS (Desenv Integração),,742220,Média,Aberto,2023-02-27T17:04:31.000-0300,2025-09-24T22:09:44.000-0300,Alexandre Dias Faria
+Problema,JDD-788343,851797,EBS - RI - Retenção Linha com Saldo Menor,,706737,Baixa,Aguardando solução,2023-02-24T16:10:58.000-0300,2025-09-24T22:09:43.000-0300,Alexandre Dias Faria
+Problema,JDD-786790,850204,ALTSA - Fiscal - Erro ao Calcular o Expert (CSS0002T),,749414,Baixa,Aberto,2023-02-23T16:48:58.000-0300,2025-09-24T22:10:33.000-0300,Alexandre Dias Faria
+Problema,JDD-782807,845934,Cancelamento do processo dwo1110s,,744744,Alta,Aberto,2023-02-20T10:49:54.000-0300,2025-10-13T12:08:58.000-0300,Alexandre Dias Faria
+Problema,JDD-773539,836325,ALTSA - Segurança - Cancelamento do processo psp0370p,,743765,Alta,Aberto,2023-02-14T10:53:24.000-0300,2025-09-26T17:29:02.000-0300,Alexandre Dias Faria
+Problema,JDD-768680,831255,HYPERION - Carga UNICOM na PLANCOM - Melhoria,,744744,Média,Em análise,2023-02-10T09:24:41.000-0300,2025-09-24T22:10:40.000-0300,Alexandre Dias Faria
+Problema,JDD-766290,828814,ALTSA - Faturamento - Retorno da SEFAZ não chega ao ALTSA - CSC4005T,,742218,Paralização,Aberto,2023-02-08T15:54:12.000-0300,2025-09-24T22:11:33.000-0300,Alexandre Dias Faria
+Problema,JDD-764482,826821,"MELHORIA: Hospital RMS, RWMS e eRWMS - automatização de tratativas",753468,715521,Média,Em análise,2023-02-07T15:55:41.000-0300,2025-09-24T22:11:39.000-0300,Alexandre Dias Faria
+Problema,JDD-746321,807778,ALTSA - INTEGRAÇÃO -Po Detail - Mensagem XorderDtlMod chegando primeiro que XOrderCre,,742218,Alta,Aberto,2023-01-27T09:24:43.000-0300,2025-09-24T22:12:32.000-0300,Alexandre Dias Faria
+Problema,JDD-744724,805999,"EBS - RI - Relatório ""Relatorio de dados do RI - em TXT - PERNAMBUCANAS"" - Incluir informações da PEFISA - Melhoria",700423,706737,Baixa,Aguardando solução,2023-01-26T10:18:06.000-0300,2025-10-21T08:11:39.000-0300,Alexandre Dias Faria
+Problema,JDD-741974,803147,"ALTSA #Melhoria#AVARIAS -validar a avaria qdo for aprovar se os artigos estão ativos, são de comercialização e não são modelo",,743764,Paralização,Aberto,2023-01-24T12:02:51.000-0300,2025-09-24T22:21:58.000-0300,Alexandre Dias Faria
+Problema,JDD-730923,791591,ALTSA - INTEGRAÇÃO -Tratar fila AQ$_QT_TDD_S_DEPARA_TRANSF_E,,742218,Muito Baixa,Aberto,2023-01-17T14:45:14.000-0300,2025-09-24T22:22:34.000-0300,Alexandre Dias Faria
+Problema,JDD-725109,785468,#Melhoria - Reprocessamento de Meta,,744744,Média,Aberto,2023-01-13T11:25:59.000-0300,2025-10-13T11:13:36.000-0300,Alexandre Dias Faria
+Problema,JDD-722664,782863,BI - Automatização estrutura hierárquica DW - Melhoria,,742095,Média,Em análise,2023-01-11T17:22:29.000-0300,2025-09-26T17:26:56.000-0300,Alexandre Dias Faria
+Problema,JDD-701630,760663,ALTSA - Saídas - CSC4005T - Erro no processamento do CVR - CSC2200P,,741859,Média,Em análise,2022-12-27T18:01:20.000-0300,2025-09-24T22:20:18.000-0300,Alexandre Dias Faria
+Problema,JDD-696056,754761,ALTSA - Estoque - Lentidão no processo cec1000p,,741859,Alta,Aberto,2022-12-22T22:17:44.000-0300,2025-09-26T17:25:12.000-0300,Alexandre Dias Faria
+Problema,JDD-694587,753169,ALTSA - Vendas - Lentidão no processo cvd1050p,,743765,Alta,Aberto,2022-12-22T01:22:54.000-0300,2025-09-26T17:24:27.000-0300,Alexandre Dias Faria
+Problema,JDD-691702,750260,ALTSA - Recebimento - Não envio de mensagens para ITEM_SUPPLIER & ITEM_SUPP_COUNTRY - Gerando PO DETAIL,,742218,Muito Baixa,Em análise,2022-12-20T14:35:00.000-0300,2025-09-24T22:20:48.000-0300,Alexandre Dias Faria
+Problema,JDD-676583,734348,ALTSA - Mercantil - Lentidão do processo cme3000p,,742218,Alta,Aberto,2022-12-09T18:49:42.000-0300,2025-09-26T17:24:03.000-0300,Alexandre Dias Faria
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-10-21T08:19:52.000-0300,Alexandre Dias Faria
+Problema,JDD-664849,722024,ALTSA - Vendas - Lentidão do processo cvs1000p - Saldo zero,,742218,Alta,Aberto,2022-12-02T14:16:01.000-0300,2025-09-26T17:22:54.000-0300,Alexandre Dias Faria
+Problema,JDD-660215,717169,ALTSA - Bonificação - Sistema CZ - Bonificacao ALTSA - Melhorias - CZB0110T,,741859,Baixa,Em análise,2022-11-30T09:20:35.000-0300,2025-09-24T22:18:39.000-0300,Alexandre Dias Faria
+Problema,JDD-645241,701361,ALTSA - Planejamento - Erro  no processo cpc5070p,,742926,Alta,Aberto,2022-11-21T00:49:12.000-0300,2025-10-13T12:08:44.000-0300,Alexandre Dias Faria
+Problema,JDD-599156,652615,"[PR] PDV´S Apresentando mensagem de erro ao finalizar compra (""ERRO DESCONHECIDO"")",722134,749312,Paralização,Fechado,2022-10-20T10:42:55.000-0300,2025-10-11T11:47:03.000-0300,
+Problema,JDD-589890,642731,EBS - RI - Relatorio de dados do RI - em TXT - PERNAMBUCANAS,935560,742220,Baixa,Fechado,2022-10-13T18:05:07.000-0300,2025-10-11T14:19:03.000-0300,
+Problema,JDD-566350,617862,ALTSA - TRANSPORTES -Histórico de envio de EDI,742926,742926,Baixa,Aberto,2022-09-29T15:07:12.000-0300,2025-09-25T15:15:35.000-0300,Alexandre Dias Faria
+Problema,JDD-562986,614156,ALTSA - Saídas - Cancelamento do processo csc1101p,,742218,Alta,Aberto,2022-09-27T16:35:18.000-0300,2025-09-26T17:21:15.000-0300,Alexandre Dias Faria
+Problema,JDD-562968,614148,ALTSA - Recebimento - Cancelamento do processo crz1000p,,742218,Alta,Aberto,2022-09-27T16:30:05.000-0300,2025-09-26T17:21:01.000-0300,Alexandre Dias Faria
+Problema,JDD-562963,614144,ALTSA - Artigos - Cancelamento do processo cac0200p,,742218,Alta,Aberto,2022-09-27T16:28:33.000-0300,2025-09-26T17:20:43.000-0300,Alexandre Dias Faria
+Problema,JDD-562959,614141,ALTSA - Saídas - Cancelamento do processo css1009p,,742218,Alta,Aberto,2022-09-27T16:27:37.000-0300,2025-09-26T17:20:13.000-0300,Alexandre Dias Faria
+Problema,JDD-547226,597445,ALTSA - Recebimento( RWMS\INTEGRAÇÃO ) não retornou dados para ALTSA - Situação 6 para 8,742218,742218,Baixa,Aberto,2022-09-16T19:07:13.000-0300,2025-09-24T22:18:39.000-0300,Alexandre Dias Faria
+Problema,JDD-517534,566022,PROBLEMA: EBS [AP] - Cadastro Funcionários - Integração dos dados do funcionário,700423,742220,Média,Em análise,2022-08-26T17:09:40.000-0300,2025-10-06T21:20:46.000-0300,Alexandre Dias Faria
+Problema,JDD-513535,561684,ALTSA - SEGURANÇA -Falha de Grants ao liberar permissão no sistema PS,,743765,Baixa,Aberto,2022-08-24T14:08:34.000-0300,2025-09-24T22:18:15.000-0300,Alexandre Dias Faria
+Problema,JDD-491536,538372,ALTSA - SAÍDAS Falha nas integrações das Notas Fiscais de transferências no estoque.,743763,743763,Paralização,Em análise,2022-08-10T10:59:24.000-0300,2025-09-24T22:17:23.000-0300,Alexandre Dias Faria
+Problema,JDD-483071,528866,ALTSA - INTEGRAÇÃO/ARTIGOS - Fila BUS - Tratamento de fila AQ$_QT_TDA_S_ITEM_RMS_E - Tabela - qt_tda_s_item_rms,,742218,Muito Baixa,Aberto,2022-08-04T16:23:34.000-0300,2025-09-24T22:17:17.000-0300,Alexandre Dias Faria
+Problema,JDD-405322,444795,ALTSA - COMPRAS - Cancelar sugestão de compra sem informação e presa na tela - CCC0065 - Melhoria,743764,742218,Baixa,Em análise,2022-06-13T13:50:08.000-0300,2025-09-26T17:18:50.000-0300,Alexandre Dias Faria
+Problema,JDD-389748,428574,ALTSA - VENDAS -Lentidão no processo cvs4000p,,742218,Alta,Aberto,2022-06-02T01:51:51.000-0300,2025-09-26T17:18:37.000-0300,Alexandre Dias Faria
+Problema,JDD-380219,418440,PEFISA: Chave PIX não Cancelada ,700303,715792,Paralização,Aguardando solução,2022-05-25T17:41:12.000-0300,2025-09-24T22:16:03.000-0300,Cezar Azevedo Florio
+Problema,JDD-376748,414803,PROBLEMA: ALTSA - [Saídas] Cancelamento do processo csc1040p,,742218,Alta,Aberto,2022-05-23T16:57:32.000-0300,2025-09-29T10:44:48.000-0300,Alexandre Dias Faria
+Problema,JDD-356060,392723,INTEGRAÇÃO/EBS  -Lentidão no processo ito3010p,,742578,Média,Aberto,2022-05-09T12:14:07.000-0300,2025-09-26T17:16:58.000-0300,Alexandre Dias Faria
+Problema,JDD-355456,392117,ALTSA - ESTOQUE/SAÍDAS -Lentidão do processo cec2225p,,743875,Alta,Aberto,2022-05-08T18:21:53.000-0300,2025-09-26T16:48:54.000-0300,Alexandre Dias Faria
+Problema,JDD-352609,388970,PROBLEMA: ALTSA - VENDAS - Cancelamento do processo cvx1003p duplicidade no objetivo de vendedor,,743764,Alta,Aberto,2022-05-06T05:43:33.000-0300,2025-10-17T11:22:39.000-0300,Alexandre Dias Faria
+Problema,JDD-342695,378535,ALTSA - Cancelamento no processo csc1740p ,752813,743875,Alta,Em análise,2022-04-28T18:56:18.000-0300,2025-09-26T16:47:39.000-0300,Alexandre Dias Faria
+Problema,JDD-266188,298899,PROBLEMA: ALTSA - [FINANCEIRO] Correção Status Lote MDC de 991 para 992 ,,742583,Baixa,Aberto,2022-03-04T10:21:50.000-0300,2025-09-24T22:15:20.000-0300,Alexandre Dias Faria
+Problema,JDD-246358,278362,ALTSA - TRANSPORTE Melhoria tela CKL0031T,743764,743875,Paralização,Em análise,2022-02-17T14:51:16.000-0300,2025-09-24T22:14:21.000-0300,Alexandre Dias Faria
+Problema,JDD-234664,266307,ALTSA - RECEBIMENTO -Recusa de OR - Situação de OR não migra para 10 - Cancelada (Logic),,742218,Alta,Em análise,2022-02-09T14:35:05.000-0300,2025-09-24T22:13:46.000-0300,Alexandre Dias Faria
+Problema,JDD-206758,237227,#MELHORIA# Atualização do LINX | Comitê,700196,742583,Média,Resolvido,2022-01-19T11:41:41.000-0300,2025-10-08T16:13:27.000-0300,Alexandre Dias Faria

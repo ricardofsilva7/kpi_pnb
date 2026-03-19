@@ -1,0 +1,11 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2080652,2205012,PROBLEMA: ALTSA - [Saída] Abort job csc1930p - Expurgo das tabelas do Comercial ,,715521,Alta,Aberto,2025-09-29T10:59:54.000-0300,2025-09-29T11:00:00.000-0300,Alexandre Dias Faria
+Problema,JDD-2071884,2195418,TSPLUS indisponível,743022,760963,Alta,Em análise,2025-09-19T10:14:15.000-0300,2025-09-29T12:23:42.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-09-29T09:47:42.000-0300,Alexandre Dias Faria
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-09-29T10:10:44.000-0300,Alexandre Dias Faria
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-09-29T09:40:24.000-0300,Alexandre Dias Faria
+Problema,JDD-1811896,1923071,Cancelamento  do processo cec1600p,,749414,Alta,Aberto,2025-02-03T09:02:58.000-0300,2025-09-29T12:07:56.000-0300,Alexandre Dias Faria
+Problema,JDD-1786171,1896253,Lentidão no processo cvd1101p,,742218,Alta,Aberto,2025-01-10T02:59:03.000-0300,2025-09-29T12:07:41.000-0300,Alexandre Dias Faria
+Problema,JDD-985554,1058958,ALTSA - Planejamento - Lentidão no processo cpc5020p,,749414,Alta,Aberto,2023-06-27T08:00:06.000-0300,2025-09-29T12:08:29.000-0300,Alexandre Dias Faria
+Problema,JDD-645241,701361,ALTSA - Planejamento - Erro  no processo cpc5070p,,742926,Alta,Aberto,2022-11-21T00:49:12.000-0300,2025-09-29T12:11:08.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-376748,414803,PROBLEMA: ALTSA - [Saídas] Cancelamento do processo csc1040p,,742218,Alta,Aberto,2022-05-23T16:57:32.000-0300,2025-09-29T10:44:48.000-0300,Alexandre Dias Faria

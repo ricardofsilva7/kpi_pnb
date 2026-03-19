@@ -1,0 +1,22 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2062740,2185331,PROBLEMA: Container não atualiza status de Impressão,,745052,Alta,Aberto,2025-09-10T12:15:56.000-0300,2025-09-10T14:06:19.000-0300,Alexandre Dias Faria
+Problema,JDD-2060391,2182781,MELHORIA: BEEHOME - Atualização Webhook aplicação broadcast,,715521,Baixa,Aberto,2025-09-08T16:21:15.000-0300,2025-09-08T17:31:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2045609,2166453,PROBLEMA: RH - Abort processo rhi1380j,,715521,Alta,Aberto,2025-08-25T17:22:02.000-0300,2025-09-01T10:33:33.000-0300,Alexandre Dias Faria
+Problema,JDD-2034506,2154113,MELHORIA: ALTSA - Agenda PC com containers Predists vinculados não permite recusa,700541,715521,Alta,Em análise,2025-08-15T15:36:01.000-0300,2025-09-02T10:57:37.000-0300,Alexandre Dias Faria
+Problema,JDD-2016705,2135249,[PROBLEMA] INDISPONIBILIDADE DOCK X HST,852265,935538,Paralização,Aberto,2025-07-31T16:16:05.000-0300,2025-09-09T11:45:01.000-0300,Cezar Azevedo Florio
+Problema,JDD-1829822,1941858,ONIDATA | COBRANSAAS - Valor Divergente,751658,744404,Baixa,Fechado,2025-02-18T06:50:10.000-0300,2025-09-05T11:24:14.000-0300,
+Problema,JDD-1758444,1863932,SYNCHRO - OCI Recommendations Advisor - SQL ,743762,742095,Baixa,Aberto,2024-12-13T12:29:28.000-0300,2025-09-05T07:51:19.000-0300,Alexandre Dias Faria
+Problema,JDD-1736235,1840913,Criação de query de extração no Synchro.,,743762,Baixa,Aberto,2024-11-25T11:28:19.000-0300,2025-09-05T07:42:21.000-0300,Alexandre Dias Faria
+Problema,JDD-1485229,1580051,SYNCHRO - ADRCST PR_ALIQUOTAS DE EXCEÇÃO (ICMS ALIQUOTA INTERNA)#G3@SYNCHRO3310699-3310716,743762,743762,Baixa,Aberto,2024-05-17T12:18:06.000-0300,2025-09-05T07:52:12.000-0300,Alexandre Dias Faria
+Problema,JDD-1482317,1576867,Erro no cálculo do IRRF de NFs de Serviços Prestados - #G3SYNCHRO - Número: 3311750,742513,742513,Muito Baixa,Aberto,2024-05-15T17:35:55.000-0300,2025-09-05T07:40:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1440231,1532997,#MELHORIAS -ADRCST PR - ATUALIZAÇÃO - VERSÃO 1.6 - Criação do Registro 1115 - Identificação da Guia de Recolhimento#G3@SYNCHRO3310716,,743762,Baixa,Aberto,2024-04-18T10:11:21.000-0300,2025-09-05T07:45:04.000-0300,Alexandre Dias Faria
+Problema,JDD-1362062,1451381,#MELHORIAS - SYNCHRO - TO ST Ressarcimento e Complementação - Melhoria,,742513,Baixa,Aberto,2024-03-07T10:50:54.000-0300,2025-09-05T07:45:50.000-0300,Alexandre Dias Faria
+Problema,JDD-1290401,1376773,#MELHORIAS - CAT 42 SP - PARAMETRO OBRIGAÇÃO ACRESCENTAR ITENS,,743762,Baixa,Aberto,2024-01-24T15:53:51.000-0300,2025-09-05T07:48:18.000-0300,Alexandre Dias Faria
+Problema,JDD-1237215,1321446,#MELHORIAS -SYNCHRO - Atualização Kit RECUP/ST - Versão 23.b1,,743762,Baixa,Aberto,2023-12-15T09:04:12.000-0300,2025-09-05T07:48:57.000-0300,Alexandre Dias Faria
+Problema,JDD-1237212,1321444,SYNCHRO - Atualização Kit CAT 42/2018 SP - Versao_23.b1 Versão da Proc 7.4 - Melhoria,743762,743762,Baixa,Aberto,2023-12-15T09:02:00.000-0300,2025-09-05T07:46:35.000-0300,Alexandre Dias Faria
+Problema,JDD-1232257,1316184,#MELHORIAS -SYNCHRO - INCLUSÃO E AUMENTO DE CAMPOS NO RELATÓRIO DOF RPA POR IMPOSTO,,742513,Baixa,Aberto,2023-12-12T10:48:36.000-0300,2025-09-05T07:41:27.000-0300,Alexandre Dias Faria
+Problema,JDD-1231238,1315147,#Melhoria - Synchro Processo de geração de grid,,743762,Baixa,Aberto,2023-12-11T15:50:54.000-0300,2025-09-05T07:47:21.000-0300,Alexandre Dias Faria
+Problema,JDD-1211658,1294848,SYNCHRO - EXPERT COMERCIALIZAÇÃO - Cálculos Transferências ADC49 - Melhoria,742513,742513,Baixa,Aberto,2023-11-28T14:59:20.000-0300,2025-09-05T07:52:48.000-0300,Alexandre Dias Faria
+Problema,JDD-801482,865495,#Melhoria - Synchro - PIS e COFINS CST incorreta,,743762,Baixa,Aberto,2023-03-06T13:02:49.000-0300,2025-09-05T07:39:03.000-0300,Alexandre Dias Faria
+Problema,JDD-414619,454639,REINF - Eventos não retornam da RFB - status Aguardando retorno RFB,747404,742513,Muito Baixa,Aberto,2022-06-20T14:36:02.000-0300,2025-09-05T07:37:22.000-0300,Alexandre Dias Faria
+Problema,JDD-391846,430787,Fechamento (atividade 15)-Falha na integração de cupons fiscais,752813,743762,Média,Aberto,2022-06-03T11:26:41.000-0300,2025-09-05T07:54:10.000-0300,Alexandre Dias Faria

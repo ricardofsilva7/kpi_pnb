@@ -1,0 +1,12 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2061378,2183822,[CADASTRO - ALTERAÇÃO] Alteração de endereço/ não reconhece cep - 0825868470529,757991,751455,Muito Baixa,Aberto,2025-09-09T12:50:22.000-0300,2025-09-16T10:50:04.000-0300,Cezar Azevedo Florio
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,757991,751455,Muito Baixa,Aberto,2025-09-05T17:40:40.000-0300,2025-09-16T10:26:31.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055480,2177230,DOCK PR - Divergência de Status de compra cliente - 20752617_JDD-2041221,757991,751455,Muito Baixa,Aberto,2025-09-03T14:11:25.000-0300,2025-09-16T10:45:10.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,,751455,Muito Baixa,Aberto,2025-09-03T11:17:07.000-0300,2025-09-16T10:27:57.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053825,2175406,DOCK PR - Descrição da transação no arquivo da LEEDS para conciliador com erro,751455,751455,Muito Baixa,Resolvido,2025-09-02T11:52:09.000-0300,2025-09-16T10:30:06.000-0300,Cezar Azevedo Florio
+Problema,JDD-2045508,2166406,DOCK PR- Erro emissão Fatura Pernambucanas Elo Mais_JDD-2019958,757991,751455,Paralização,Em análise,2025-08-25T16:35:46.000-0300,2025-09-16T10:41:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-09-16T10:49:18.000-0300,Cezar Azevedo Florio
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,757991,751455,Baixa,Em análise,2025-08-04T14:20:33.000-0300,2025-09-16T10:24:27.000-0300,Cezar Azevedo Florio
+Problema,JDD-1932421,2047781,MELHORIA: Extração Matinal de Indicadores de Vendas DW/BI,750974,715521,Média,Em análise,2025-05-19T10:20:49.000-0300,2025-09-16T09:07:36.000-0300,
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-09-16T09:03:51.000-0300,
+Problema,JDD-997089,1070842,Lentidão no processo dwc1195p,937803,744744,Alta,Fechado,2023-07-03T20:45:37.000-0300,2025-09-16T11:05:15.000-0300,

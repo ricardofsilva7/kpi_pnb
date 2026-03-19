@@ -1,0 +1,5 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2078509,2202611,Erro Token Gemalto - API faturas e ver senha,716501,745012,Média,Aberto,2025-09-26T07:03:40.000-0300,2025-10-16T16:46:02.000-0300,Cezar Azevedo Florio
+Problema,JDD-2057092,2179078,[PROBLEMA] FALHA SINCRONISMO STANDIN X MIP,700303,935538,Média,Em solução definitiva,2025-09-04T17:10:29.000-0300,2025-10-16T14:55:32.000-0300,Cezar Azevedo Florio
+Problema,JDD-2055480,2177230,DOCK PR - Divergência de Status de compra cliente - 20752617_JDD-2041221,751455,751455,Muito Baixa,Fechado,2025-09-03T14:11:25.000-0300,2025-10-16T17:43:59.000-0300,Cezar Azevedo Florio
+Problema,JDD-2053825,2175406,DOCK PR - Descrição da transação no arquivo da LEEDS para conciliador com erro,751455,751455,Muito Baixa,Fechado,2025-09-02T11:52:09.000-0300,2025-10-16T10:35:59.000-0300,Cezar Azevedo Florio

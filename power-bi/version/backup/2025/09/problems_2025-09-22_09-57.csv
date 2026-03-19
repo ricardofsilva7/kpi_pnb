@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2060391,2182781,MELHORIA: BEEHOME - Atualização Webhook aplicação broadcast,,715521,Baixa,Aberto,2025-09-08T16:21:15.000-0300,2025-09-08T17:31:38.000-0300,Alexandre Dias Faria
+Problema,JDD-2025964,2144991,ONIDATA | FGTS - Falha em crédito e reserva não cancelada na Caixa,751658,751658,Baixa,Aguardando solução,2025-08-08T12:46:51.000-0300,2025-09-08T16:32:47.000-0300,Cezar Azevedo Florio
+Problema,JDD-2025959,2144987,ONIDATA | COBRANSAAS - Erro Creliq - Pagamento parcial,751658,751658,Baixa,Aguardando solução,2025-08-08T12:40:12.000-0300,2025-09-08T16:19:38.000-0300,Cezar Azevedo Florio
+Problema,JDD-1977932,2094746,ONIDATA | FGTS - Cliente com Reserva não recebeu valor em conta,751658,744404,Baixa,Aguardando solução,2025-06-27T10:41:04.000-0300,2025-09-08T16:33:13.000-0300,Cezar Azevedo Florio
+Problema,JDD-1932515,2047884,"ONIDATA | CP - BAIXA ONLINE - STATUS ""Duplicado""",751658,744404,Baixa,Em solução definitiva,2025-05-19T10:52:20.000-0300,2025-09-08T16:18:46.000-0300,Cezar Azevedo Florio
+Problema,JDD-1928670,2044006,ONIDATA | CP - TELA DUPLICADOS ,751658,744404,Baixa,Em solução definitiva,2025-05-15T11:11:48.000-0300,2025-09-08T16:16:35.000-0300,Cezar Azevedo Florio
+Problema,JDD-674287,731962,PROBLEMA: EBS - RI - Entrada Única - Retornar status,700423,742578,Baixa,Em análise,2022-12-08T17:09:59.000-0300,2025-09-08T22:29:44.000-0300,

@@ -1,0 +1,9 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Aberto,2025-09-17T09:01:20.000-0300,2025-09-17T09:02:25.000-0300,Cezar Azevedo Florio
+Problema,JDD-2063737,2186333,P2 - Crítico | JDD-2063050 - Falha de notas autorizadas pela Sefaz não estão retornando como autorizadas no Altsa,760827,760827,Baixa,Em análise,2025-09-11T10:11:55.000-0300,2025-09-17T14:42:05.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-2052380,2173772,ERRO PUBLICAÇÕES - SHAREPOINT,935540,935540,Média,Em análise,2025-09-01T12:21:39.000-0300,2025-09-17T14:14:08.000-0300,Alexandre Dias Faria
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Em análise,2025-08-15T14:12:10.000-0300,2025-09-17T13:58:52.000-0300,Alexandre Dias Faria
+Problema,JDD-2009772,2127970,[PROBLEMA] INDISPONIBILIDADE AO ENVIAR CARTÃO PARA IMPRESSÃO,751455,935538,Paralização,Aberto,2025-07-25T09:44:41.000-0300,2025-09-17T11:40:44.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1807611,1918633,P2 - Critico | JDD-1790921 - Pastas de Redes Indisponíveis para várias áreas,752737,759205,Paralização,Em análise,2025-01-29T11:23:43.000-0300,2025-09-17T14:53:12.000-0300,
+Problema,JDD-1024332,1099215,PROBLEMA: ALTSA - Estoque - Erro no processo  cec3330p,700185,742218,Alta,Em análise,2023-07-20T10:41:26.000-0300,2025-09-17T09:22:51.000-0300,
+Problema,JDD-13621,34738,EBS - JOB - CA 3254192-Analisar lentidão do processo itg1010p ,,742927,Média,Em análise,2021-08-19T21:06:04.000-0300,2025-09-17T10:30:53.000-0300,

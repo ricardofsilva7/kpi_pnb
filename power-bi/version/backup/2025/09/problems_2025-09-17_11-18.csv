@@ -1,0 +1,4 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2069632,2192671, API de desbloqueio de cartões no APP,716501,745012,Muito Baixa,Aberto,2025-09-17T09:01:20.000-0300,2025-09-17T09:02:25.000-0300,Cezar Azevedo Florio
+Problema,JDD-1024332,1099215,PROBLEMA: ALTSA - Estoque - Erro no processo  cec3330p,700185,742218,Alta,Em análise,2023-07-20T10:41:26.000-0300,2025-09-17T09:22:51.000-0300,
+Problema,JDD-13621,34738,EBS - JOB - CA 3254192-Analisar lentidão do processo itg1010p ,,742927,Média,Em análise,2021-08-19T21:06:04.000-0300,2025-09-17T10:30:53.000-0300,

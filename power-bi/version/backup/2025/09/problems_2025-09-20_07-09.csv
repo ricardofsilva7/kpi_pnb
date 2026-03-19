@@ -1,0 +1,7 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2061378,2183822,[CADASTRO - ALTERAÇÃO] Alteração de endereço/ não reconhece cep - 0825868470529,751455,751455,Muito Baixa,Resolvido,2025-09-09T12:50:22.000-0300,2025-09-18T10:02:34.000-0300,Cezar Azevedo Florio
+Problema,JDD-1946448,2062421,INTEGRAÇÃO LG,935540,751130,Alta,Aberto,2025-05-30T15:50:13.000-0300,2025-09-18T15:53:56.000-0300,
+Problema,JDD-1929064,2044351,[PROBLEMA] PEFISA: Upgrade PIX-CORE,700303,752327,Média,Resolvido,2025-05-15T15:07:49.000-0300,2025-09-18T16:32:47.000-0300,
+Problema,JDD-1755809,1861215,P2 - Critico | JDD-1751820 | Travamento no banco de dados DW da Oracle | Comitê,701857,755177,Média,Em análise,2024-12-11T15:51:59.000-0300,2025-09-18T15:19:46.000-0300,
+Problema,JDD-829059,894677,EBS - RI - Monitoramento de Notas Fiscais(Tela 3) - Aprovação RI Retenção,935560,742578,Baixa,Resolvido,2023-03-21T16:08:59.000-0300,2025-09-18T16:29:00.000-0300,
+Problema,JDD-319370,354233,ALTSA -LOGíSTICA -Melhoria Erro gerar Nota Fiscal NF de SAída,937803,743875,Média,Em solução definitiva,2022-04-12T11:39:11.000-0300,2025-09-18T08:45:12.000-0300,

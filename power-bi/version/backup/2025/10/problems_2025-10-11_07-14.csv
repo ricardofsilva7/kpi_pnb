@@ -1,0 +1,16 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2093790,2219058,PROBLEMA: ALTSA - Estoque - Divergência de estoque físico x contábil relacionado a Ajuste de Inventário,700541,715521,Média,Em análise,2025-10-10T16:39:55.000-0300,2025-10-10T16:53:13.000-0300,Alexandre Dias Faria
+Problema,JDD-2093323,2218490,Campanhas do Portal EVA não estão executando,238425,742575,Média,Resolvido,2025-10-10T10:31:20.000-0300,2025-10-10T11:45:34.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2088318,2213189,MARCAÇÃO DE PONTO,935540,935540,Média,Em análise,2025-10-06T14:20:55.000-0300,2025-10-10T10:49:42.000-0300,Alexandre Dias Faria
+Problema,JDD-2074031,2197647,ID de Problema - Sharepoint Balanço de caixa e Publicações interna com erro 500,200377,200377,Média,Em análise,2025-09-22T10:48:39.000-0300,2025-10-10T19:27:42.000-0300,Alexandre Dias Faria
+Problema,JDD-2071775,2195163,PROBLEMA: ALTSA - Abort job FDI1005P - Interfaceamento da Tesouraria pra MOV CAIXA MDC,700208,715521,Alta,Em análise,2025-09-19T08:22:56.000-0300,2025-10-10T14:33:14.000-0300,Alexandre Dias Faria
+Problema,JDD-2071765,2195158,MELHORIA: ALTSA - Inclusão de travas para não permitir alteração de movimentos já contabilizados,700208,715521,Baixa,Aberto,2025-09-19T07:37:56.000-0300,2025-10-10T12:12:27.000-0300,Alexandre Dias Faria
+Problema,JDD-2059950,2182240,PROBLEMA: BEEHOME - [RH] Correção Colaboradores Desligados ,760526,715521,Média,Em análise,2025-09-08T11:17:23.000-0300,2025-10-10T13:41:19.000-0300,Alexandre Dias Faria
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,757991,751455,Muito Baixa,Em análise,2025-09-05T17:40:40.000-0300,2025-10-10T14:45:29.000-0300,Cezar Azevedo Florio
+Problema,JDD-2057777,2179885,PROBLEMA: BEEHOME -  Bot Resultado 2.0,760526,715521,Baixa,Em análise,2025-09-05T11:15:37.000-0300,2025-10-10T11:06:02.000-0300,Alexandre Dias Faria
+Problema,JDD-1998575,2116315,[PROBLEMA] AJUSTE PARA CRIAÇÃO DA CONTA MATERA FERIADO,305310,935538,Média,Aberto,2025-07-15T15:50:27.000-0300,2025-10-10T09:44:51.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1996610,2114215,PROBLEMA: Alteração de POs via RIB Não Geram Mensagem de APPOINTHDRMOD para o RMS,715991,753468,Média,Em análise,2025-07-14T11:10:05.000-0300,2025-10-10T09:32:48.000-0300,Alexandre Dias Faria
+Problema,JDD-1950678,2066683,PROBLEMA: Mensagens paradas no hospital do RMS/RWMS,700541,715521,Muito Baixa,Em análise,2025-06-03T20:04:03.000-0300,2025-10-10T18:00:53.000-0300,Alexandre Dias Faria
+Problema,JDD-1929064,2044351,[PROBLEMA] PEFISA: Upgrade PIX-CORE,700303,752327,Média,Fechado,2025-05-15T15:07:49.000-0300,2025-10-10T12:19:03.000-0300,
+Problema,JDD-1820885,1932467,PEFISA: Conciliação Contas Ativas Matera x Bacen,742970,752327,Baixa,Fechado,2025-02-10T14:29:28.000-0300,2025-10-10T09:16:03.000-0300,
+Problema,JDD-1051290,1127344,PROBLEMA: ALTSA - Estoque - DIVERGÊNCIA DE ESTOQUE CEC2226P,753376,742218,Média,Em análise,2023-08-08T17:01:03.000-0300,2025-10-10T16:54:32.000-0300,Alexandre Dias Faria

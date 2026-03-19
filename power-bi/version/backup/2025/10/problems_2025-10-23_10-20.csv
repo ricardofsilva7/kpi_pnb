@@ -1,0 +1,12 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2090124,2215177,Erros cupons 2D ,,721542,Baixa,Aberto,2025-10-07T17:41:03.000-0300,2025-10-07T20:02:29.000-0300,Victor Soares Assuncao
+Problema,JDD-2089655,2214727,DOCK PR - Transações debito (LEEDS) não enviadas no arquivo do DataLake ,757991,751455,Muito Baixa,Em análise,2025-10-07T14:04:54.000-0300,2025-10-07T14:10:47.000-0300,Cezar Azevedo Florio
+Problema,JDD-2074430,2198119,[PROBLEMA] Transação app palmeiras ,716501,745012,Muito Baixa,Aberto,2025-09-22T14:45:23.000-0300,2025-10-08T11:58:06.000-0300,Cezar Azevedo Florio
+Problema,JDD-2046233,2167038,[PROBLEMA] INDISPONIBILIDADE TRANSAÇÕES ON-US,935538,935538,Muito Baixa,Aberto,2025-08-26T09:24:30.000-0300,2025-10-08T08:41:26.000-0300,Cezar Azevedo Florio
+Problema,JDD-2034346,2153924,PROBLEMA: ALTSA - Msg de deleção de UDAs não está integrando no RMS,700185,715521,Média,Resolvido,2025-08-15T14:12:10.000-0300,2025-10-07T13:38:17.000-0300,Alexandre Dias Faria
+Problema,JDD-1994818,2112288,[PROBLEMA] CHAVE PIX NÃO DISPONIVEL - APP PALMEIRAS,935121,745011,Média,Aberto,2025-07-11T17:59:49.000-0300,2025-10-08T16:41:50.000-0300,Rodrigo Fernandes Carvalho
+Problema,JDD-1864456,1977684,LG | #AI | Integração LG X ALTSA ,,742583,Muito Baixa,Aberto,2025-03-19T17:47:41.000-0300,2025-10-07T12:17:19.000-0300,Alexandre Dias Faria
+Problema,JDD-1807611,1918633,P2 - Critico | JDD-1790921 - Pastas de Redes Indisponíveis para várias áreas,760827,759205,Paralização,Resolvido,2025-01-29T11:23:43.000-0300,2025-10-08T16:13:05.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1701101,1804873,DOCK- PROBLEMA ARQUIVO CON_T112  COM ERROS DE CARACTER ESPECIAL,751455,751455,Paralização,Resolvido,2024-10-25T09:55:14.000-0300,2025-10-07T11:15:49.000-0300,Cezar Azevedo Florio
+Problema,JDD-1099297,1177324,P1 - Alto Impacto | JDD-1095529 | Cancelamentos em massa por timeout,760827,747259,Média,Resolvido,2023-09-13T11:03:23.000-0300,2025-10-07T09:03:23.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-206758,237227,#MELHORIA# Atualização do LINX | Comitê,700196,742583,Média,Resolvido,2022-01-19T11:41:41.000-0300,2025-10-08T16:13:27.000-0300,Alexandre Dias Faria

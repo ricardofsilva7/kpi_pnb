@@ -1,0 +1,9 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2110742,2237599,[Caso: 04657159] PDV em Loop no estado A RECEBER,,751297,Baixa,Aberto,2025-10-27T09:23:31.000-0300,2025-10-27T09:24:22.000-0300,Victor Soares Assuncao
+Problema,JDD-2110655,2237530,Campanhas não foram executadas no final de semana e nem hoje.,238425,742575,Média,Resolvido,2025-10-27T08:43:12.000-0300,2025-10-27T17:16:43.000-0300,Mainara Alves Dias Martorelli
+Problema,JDD-2099725,2225629,DOCK PR- Cupom sem dados do cliente,757991,751455,Baixa,Em análise,2025-10-16T10:38:33.000-0300,2025-10-27T15:02:41.000-0300,Cezar Azevedo Florio
+Problema,JDD-2058294,2180505,DOCK PR -  Extração de Dados de Taguamento: Merci 'Pagar Sem Cartão' - Cartão Pernambucanas,751455,751455,Muito Baixa,Resolvido,2025-09-05T17:40:40.000-0300,2025-10-27T12:32:18.000-0300,Cezar Azevedo Florio
+Problema,JDD-2057777,2179885,PROBLEMA: BEEHOME -  Bot Resultado 2.0,760526,715521,Baixa,Em análise,2025-09-05T11:15:37.000-0300,2025-10-27T14:46:07.000-0300,Alexandre Dias Faria
+Problema,JDD-2001894,2119664,DOCK PR- CONTA/CARTAO] Duplicidade de parcelamento,757991,751455,Paralização,Em análise,2025-07-18T09:28:51.000-0300,2025-10-27T12:33:51.000-0300,Cezar Azevedo Florio
+Problema,JDD-1928547,2043837,Alarmes Bacula ,732395,759205,Baixa,Aguardando solução,2025-05-15T10:22:30.000-0300,2025-10-27T14:53:43.000-0300,Alexandre Fonseca Assumpcao Santos
+Problema,JDD-1856997,1970022,PROBLEMA: EBS - AI Aprovação Tela DDV,700423,754234,Baixa,Aberto,2025-03-13T11:45:26.000-0300,2025-10-27T16:37:48.000-0300,Alexandre Dias Faria

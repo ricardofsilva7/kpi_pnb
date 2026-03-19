@@ -1,0 +1,8 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2088318,2213189,MARCAÇÃO DE PONTO,935540,935540,Média,Em análise,2025-10-06T14:20:55.000-0300,2025-10-13T10:28:08.000-0300,Alexandre Dias Faria
+Problema,JDD-2073972,2197610,Portal de gestão não loga,935540,935540,Paralização,Resolvido,2025-09-22T10:19:08.000-0300,2025-10-13T10:04:33.000-0300,Alexandre Dias Faria
+Problema,JDD-2055191,2176847,DOCK PR - Relançamento de compras Cliente: 20132602_ JDD-2040646,757991,751455,Muito Baixa,Em análise,2025-09-03T11:17:07.000-0300,2025-10-13T10:43:16.000-0300,Cezar Azevedo Florio
+Problema,JDD-2048468,2169562,DOCK PR - Processamento - Compra a vista entrou como parcela - MasterCard_JDD-2015414,757991,751455,Baixa,Em análise,2025-08-27T17:45:29.000-0300,2025-10-13T10:42:31.000-0300,Cezar Azevedo Florio
+Problema,JDD-2040964,2161507,DOCK PR - Processamento de compra - chamado JDD-1990270,757991,751455,Muito Baixa,Em análise,2025-08-21T15:43:35.000-0300,2025-10-13T10:39:43.000-0300,Cezar Azevedo Florio
+Problema,JDD-1227275,1311011,Altsa - Saídas - Melhoria no processo CSC1930P de Expurgo das Ordens_Saidas,752813,743763,Muito Baixa,Fechado,2023-12-08T09:48:50.000-0300,2025-10-13T10:18:00.000-0300,
+Problema,JDD-1177126,1259086,DOCK: Chargeback/Pré arbitragem de transações parceladas - ELO,757991,751455,Muito Baixa,Em análise,2023-11-06T14:58:46.000-0300,2025-10-13T10:36:33.000-0300,Cezar Azevedo Florio

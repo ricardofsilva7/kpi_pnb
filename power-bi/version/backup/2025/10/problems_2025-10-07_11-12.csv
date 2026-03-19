@@ -1,0 +1,6 @@
+﻿Tipo de item,Chave do item,ID do item,Resumo,Responsável,Solicitante,Prioridade,Situação,Criado,Atualizado,Campo personalizado (Gerência Responsável - Alianças)
+Problema,JDD-2064025,2186704,MELHORIA: DW - Revisão da malha batch,750974,715521,Média,Em análise,2025-09-11T14:30:11.000-0300,2025-10-07T08:36:55.000-0300,Alexandre Dias Faria
+Problema,JDD-2020136,2138944,DOCK PR- Cobrança de anuidade para cartão cancelado,757991,751455,Baixa,Em análise,2025-08-04T14:20:33.000-0300,2025-10-07T10:02:23.000-0300,Cezar Azevedo Florio
+Problema,JDD-1798800,1909392,PROBLEMA: Reduções OCI - Bases PROD - Expurga - DW,750974,742095,Média,Em análise,2025-01-21T16:39:32.000-0300,2025-10-07T08:38:54.000-0300,Alexandre Dias Faria
+Problema,JDD-1701101,1804873,DOCK- PROBLEMA ARQUIVO CON_T112  COM ERROS DE CARACTER ESPECIAL,757991,751455,Paralização,Em análise,2024-10-25T09:55:14.000-0300,2025-10-07T09:46:56.000-0300,Cezar Azevedo Florio
+Problema,JDD-1099297,1177324,P1 - Alto Impacto | JDD-1095529 | Cancelamentos em massa por timeout,760827,747259,Média,Resolvido,2023-09-13T11:03:23.000-0300,2025-10-07T09:03:23.000-0300,Alexandre Fonseca Assumpcao Santos
